@@ -1,0 +1,13 @@
+﻿sku,item_name,category,quantity,reorder_point,unit_cost_usd,total_value_usd,expiry_date,days_until_expiry,alert_status,location
+BIO-110,Nebulizer Mask Kit,Respiratory,22,20,7.8,171.6,2026-12-18,-4,EXPIRED,ER-Supply-B
+BIO-104,Nitrile Exam Gloves (Box 100),PPE,180,50,9.25,1665.0,2026-12-20,-2,EXPIRED,Central-Warehouse
+BIO-105,Ventilator Bacterial Filter,Respiratory,8,15,24.0,192.0,2027-01-05,14,EXPIRING_SOON,ICU-Storage-A
+BIO-101,ECG Electrodes (Pack 50),Consumables,12,25,18.5,222.0,2027-01-10,19,EXPIRING_SOON,ICU-Storage-A
+BIO-108,Syringe 10ml Luer Lock (Box),Consumables,14,30,14.75,206.5,2027-01-15,24,EXPIRING_SOON,Central-Warehouse
+BIO-106,Defibrillator Pads Adult,Emergency,6,10,42.0,252.0,2027-02-18,58,LOW_STOCK,ER-Supply-B
+BIO-103,SpO2 Sensor Adult Reusable,Sensors,4,8,85.0,340.0,2028-06-01,527,LOW_STOCK,Biomed-Lab
+BIO-112,Blood Pressure Cuff Adult,Sensors,9,10,34.0,306.0,2029-04-01,831,LOW_STOCK,Outpatient-2
+BIO-102,Infusion Pump Tubing Set,Consumables,45,20,12.0,540.0,2027-03-15,83,HEALTHY,ER-Supply-B
+BIO-107,Ultrasound Gel 250ml,Imaging,30,15,6.5,195.0,2027-09-30,282,HEALTHY,Radiology-1
+BIO-111,Sterile Gauze Swabs (Pack),Consumables,95,40,5.4,513.0,2027-11-12,325,HEALTHY,Central-Warehouse
+BIO-109,Pulse Oximeter Handheld,Equipment,3,2,210.0,630.0,2030-01-01,1106,HEALTHY,Biomed-Lab

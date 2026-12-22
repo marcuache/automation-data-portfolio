@@ -1,0 +1,212 @@
+﻿product_id,title,category,price_gbp,price_tier,rating_stars,in_stock,product_url,scraped_at_utc
+981,It's Only the Himalayas,Travel,45.17,Premium (>£40),2,True,https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html,2026-12-22T00:13:17Z
+811,Full Moon over Noah’s Ark: An Odyssey to Mount Ararat and Beyond,Travel,49.43,Premium (>£40),4,True,https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html,2026-12-22T00:13:17Z
+732,See America: A Celebration of Our National Parks & Treasured Sites,Travel,48.87,Premium (>£40),3,True,https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html,2026-12-22T00:13:17Z
+552,Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel,Travel,36.94,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html,2026-12-22T00:13:17Z
+504,Under the Tuscan Sun,Travel,37.33,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html,2026-12-22T00:13:17Z
+458,A Summer In Europe,Travel,44.34,Premium (>£40),2,True,https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html,2026-12-22T00:13:17Z
+446,The Great Railway Bazaar,Travel,30.54,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html,2026-12-22T00:13:17Z
+421,A Year in Provence (Provence #1),Travel,56.88,Premium (>£40),4,True,https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html,2026-12-22T00:13:17Z
+277,The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2),Travel,23.21,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html,2026-12-22T00:13:17Z
+198,Neither Here nor There: Travels in Europe,Travel,38.95,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html,2026-12-22T00:13:17Z
+1,"1,000 Places to See Before You Die",Travel,26.08,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html,2026-12-22T00:13:17Z
+997,Sharp Objects,Mystery,47.82,Premium (>£40),4,True,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,2026-12-22T00:13:17Z
+963,"In a Dark, Dark Wood",Mystery,19.63,Budget (<£20),1,True,https://books.toscrape.com/catalogue/in-a-dark-dark-wood_963/index.html,2026-12-22T00:13:17Z
+942,The Past Never Ends,Mystery,56.5,Premium (>£40),4,True,https://books.toscrape.com/catalogue/the-past-never-ends_942/index.html,2026-12-22T00:13:17Z
+877,A Murder in Time,Mystery,16.64,Budget (<£20),1,True,https://books.toscrape.com/catalogue/a-murder-in-time_877/index.html,2026-12-22T00:13:17Z
+852,The Murder of Roger Ackroyd (Hercule Poirot #4),Mystery,44.1,Premium (>£40),4,True,https://books.toscrape.com/catalogue/the-murder-of-roger-ackroyd-hercule-poirot-4_852/index.html,2026-12-22T00:13:17Z
+754,The Last Mile (Amos Decker #2),Mystery,54.21,Premium (>£40),2,True,https://books.toscrape.com/catalogue/the-last-mile-amos-decker-2_754/index.html,2026-12-22T00:13:17Z
+743,That Darkness (Gardiner and Renner #1),Mystery,13.92,Budget (<£20),1,True,https://books.toscrape.com/catalogue/that-darkness-gardiner-and-renner-1_743/index.html,2026-12-22T00:13:17Z
+742,Tastes Like Fear (DI Marnie Rome #3),Mystery,10.69,Budget (<£20),1,True,https://books.toscrape.com/catalogue/tastes-like-fear-di-marnie-rome-3_742/index.html,2026-12-22T00:13:17Z
+657,A Time of Torment (Charlie Parker #14),Mystery,48.35,Premium (>£40),5,True,https://books.toscrape.com/catalogue/a-time-of-torment-charlie-parker-14_657/index.html,2026-12-22T00:13:17Z
+656,A Study in Scarlet (Sherlock Holmes #1),Mystery,16.73,Budget (<£20),2,True,https://books.toscrape.com/catalogue/a-study-in-scarlet-sherlock-holmes-1_656/index.html,2026-12-22T00:13:17Z
+627,Poisonous (Max Revere Novels #3),Mystery,26.8,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/poisonous-max-revere-novels-3_627/index.html,2026-12-22T00:13:17Z
+624,Murder at the 42nd Street Library (Raymond Ambler #1),Mystery,54.36,Premium (>£40),4,True,https://books.toscrape.com/catalogue/murder-at-the-42nd-street-library-raymond-ambler-1_624/index.html,2026-12-22T00:13:17Z
+623,Most Wanted,Mystery,35.28,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/most-wanted_623/index.html,2026-12-22T00:13:17Z
+620,Hide Away (Eve Duncan #20),Mystery,11.84,Budget (<£20),1,True,https://books.toscrape.com/catalogue/hide-away-eve-duncan-20_620/index.html,2026-12-22T00:13:17Z
+613,Boar Island (Anna Pigeon #19),Mystery,59.48,Premium (>£40),3,True,https://books.toscrape.com/catalogue/boar-island-anna-pigeon-19_613/index.html,2026-12-22T00:13:17Z
+609,The Widow,Mystery,27.26,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/the-widow_609/index.html,2026-12-22T00:13:17Z
+602,Playing with Fire,Mystery,13.71,Budget (<£20),3,True,https://books.toscrape.com/catalogue/playing-with-fire_602/index.html,2026-12-22T00:13:17Z
+506,What Happened on Beale Street (Secrets of the South Mysteries #2),Mystery,25.37,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/what-happened-on-beale-street-secrets-of-the-south-mysteries-2_506/index.html,2026-12-22T00:13:17Z
+491,The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1),Mystery,52.3,Premium (>£40),5,True,https://books.toscrape.com/catalogue/the-bachelor-girls-guide-to-murder-herringford-and-watts-mysteries-1_491/index.html,2026-12-22T00:13:17Z
+464,Delivering the Truth (Quaker Midwife Mystery #1),Mystery,20.89,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/delivering-the-truth-quaker-midwife-mystery-1_464/index.html,2026-12-22T00:13:17Z
+452,The Mysterious Affair at Styles (Hercule Poirot #1),Mystery,24.8,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/the-mysterious-affair-at-styles-hercule-poirot-1_452/index.html,2026-12-22T00:13:17Z
+433,In the Woods (Dublin Murder Squad #1),Mystery,38.38,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/in-the-woods-dublin-murder-squad-1_433/index.html,2026-12-22T00:13:17Z
+280,The Silkworm (Cormoran Strike #2),Mystery,23.05,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/the-silkworm-cormoran-strike-2_280/index.html,2026-12-22T00:13:17Z
+247,The Exiled,Mystery,43.45,Premium (>£40),3,True,https://books.toscrape.com/catalogue/the-exiled_247/index.html,2026-12-22T00:13:17Z
+239,The Cuckoo's Calling (Cormoran Strike #1),Mystery,19.21,Budget (<£20),1,True,https://books.toscrape.com/catalogue/the-cuckoos-calling-cormoran-strike-1_239/index.html,2026-12-22T00:13:17Z
+154,Extreme Prey (Lucas Davenport #26),Mystery,25.4,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/extreme-prey-lucas-davenport-26_154/index.html,2026-12-22T00:13:17Z
+137,Career of Evil (Cormoran Strike #3),Mystery,24.72,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/career-of-evil-cormoran-strike-3_137/index.html,2026-12-22T00:13:17Z
+76,The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1),Mystery,57.7,Premium (>£40),4,True,https://books.toscrape.com/catalogue/the-no-1-ladies-detective-agency-no-1-ladies-detective-agency-1_76/index.html,2026-12-22T00:13:17Z
+66,The Girl You Lost,Mystery,12.29,Budget (<£20),5,True,https://books.toscrape.com/catalogue/the-girl-you-lost_66/index.html,2026-12-22T00:13:17Z
+65,The Girl In The Ice (DCI Erika Foster #1),Mystery,15.85,Budget (<£20),3,True,https://books.toscrape.com/catalogue/the-girl-in-the-ice-dci-erika-foster-1_65/index.html,2026-12-22T00:13:17Z
+8,Blood Defense (Samantha Brinkman #1),Mystery,20.3,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/blood-defense-samantha-brinkman-1_8/index.html,2026-12-22T00:13:17Z
+2,1st to Die (Women's Murder Club #1),Mystery,53.98,Premium (>£40),1,True,https://books.toscrape.com/catalogue/1st-to-die-womens-murder-club-1_2/index.html,2026-12-22T00:13:17Z
+999,Tipping the Velvet,Historical Fiction,53.74,Premium (>£40),1,True,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,2026-12-22T00:13:17Z
+894,Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton,Historical Fiction,29.69,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/forever-and-forever-the-courtship-of-henry-longfellow-and-fanny-appleton_894/index.html,2026-12-22T00:13:17Z
+876,A Flight of Arrows (The Pathfinders #2),Historical Fiction,55.53,Premium (>£40),5,True,https://books.toscrape.com/catalogue/a-flight-of-arrows-the-pathfinders-2_876/index.html,2026-12-22T00:13:17Z
+846,The House by the Lake,Historical Fiction,36.95,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/the-house-by-the-lake_846/index.html,2026-12-22T00:13:17Z
+821,Mrs. Houdini,Historical Fiction,30.25,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/mrs-houdini_821/index.html,2026-12-22T00:13:17Z
+759,The Marriage of Opposites,Historical Fiction,28.08,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/the-marriage-of-opposites_759/index.html,2026-12-22T00:13:17Z
+696,Glory over Everything: Beyond The Kitchen House,Historical Fiction,45.84,Premium (>£40),3,True,https://books.toscrape.com/catalogue/glory-over-everything-beyond-the-kitchen-house_696/index.html,2026-12-22T00:13:17Z
+622,"Love, Lies and Spies",Historical Fiction,20.55,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/love-lies-and-spies_622/index.html,2026-12-22T00:13:17Z
+612,A Paris Apartment,Historical Fiction,39.01,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/a-paris-apartment_612/index.html,2026-12-22T00:13:17Z
+597,Lilac Girls,Historical Fiction,17.28,Budget (<£20),2,True,https://books.toscrape.com/catalogue/lilac-girls_597/index.html,2026-12-22T00:13:17Z
+493,The Constant Princess (The Tudor Court #1),Historical Fiction,16.62,Budget (<£20),3,True,https://books.toscrape.com/catalogue/the-constant-princess-the-tudor-court-1_493/index.html,2026-12-22T00:13:17Z
+448,The Invention of Wings,Historical Fiction,37.34,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/the-invention-of-wings_448/index.html,2026-12-22T00:13:17Z
+420,World Without End (The Pillars of the Earth #2),Historical Fiction,32.97,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/world-without-end-the-pillars-of-the-earth-2_420/index.html,2026-12-22T00:13:17Z
+351,The Passion of Dolssa,Historical Fiction,28.32,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/the-passion-of-dolssa_351/index.html,2026-12-22T00:13:17Z
+322,Girl With a Pearl Earring,Historical Fiction,26.77,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/girl-with-a-pearl-earring_322/index.html,2026-12-22T00:13:17Z
+299,Voyager (Outlander #3),Historical Fiction,21.07,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/voyager-outlander-3_299/index.html,2026-12-22T00:13:17Z
+273,The Red Tent,Historical Fiction,35.66,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/the-red-tent_273/index.html,2026-12-22T00:13:17Z
+259,The Last Painting of Sara de Vos,Historical Fiction,55.55,Premium (>£40),2,True,https://books.toscrape.com/catalogue/the-last-painting-of-sara-de-vos_259/index.html,2026-12-22T00:13:17Z
+253,The Guernsey Literary and Potato Peel Pie Society,Historical Fiction,49.53,Premium (>£40),1,True,https://books.toscrape.com/catalogue/the-guernsey-literary-and-potato-peel-pie-society_253/index.html,2026-12-22T00:13:17Z
+160,Girl in the Blue Coat,Historical Fiction,46.83,Premium (>£40),2,True,https://books.toscrape.com/catalogue/girl-in-the-blue-coat_160/index.html,2026-12-22T00:13:17Z
+128,Between Shades of Gray,Historical Fiction,20.79,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/between-shades-of-gray_128/index.html,2026-12-22T00:13:17Z
+97,While You Were Mine,Historical Fiction,41.32,Premium (>£40),5,True,https://books.toscrape.com/catalogue/while-you-were-mine_97/index.html,2026-12-22T00:13:17Z
+80,The Secret Healer,Historical Fiction,34.56,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/the-secret-healer_80/index.html,2026-12-22T00:13:17Z
+56,Starlark,Historical Fiction,25.83,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/starlark_56/index.html,2026-12-22T00:13:17Z
+31,Lost Among the Living,Historical Fiction,27.7,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/lost-among-the-living_31/index.html,2026-12-22T00:13:17Z
+3,A Spy's Devotion (The Regency Spies of London #1),Historical Fiction,16.97,Budget (<£20),5,True,https://books.toscrape.com/catalogue/a-spys-devotion-the-regency-spies-of-london-1_3/index.html,2026-12-22T00:13:17Z
+987,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),Sequential Art,52.29,Premium (>£40),5,True,https://books.toscrape.com/catalogue/scott-pilgrims-precious-little-life-scott-pilgrim-1_987/index.html,2026-12-22T00:13:17Z
+949,Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2),Sequential Art,16.28,Budget (<£20),1,True,https://books.toscrape.com/catalogue/tsubasa-world-chronicle-2-tsubasa-world-chronicle-2_949/index.html,2026-12-22T00:13:17Z
+947,This One Summer,Sequential Art,19.49,Budget (<£20),4,True,https://books.toscrape.com/catalogue/this-one-summer_947/index.html,2026-12-22T00:13:17Z
+940,The Nameless City (The Nameless City #1),Sequential Art,38.16,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/the-nameless-city-the-nameless-city-1_940/index.html,2026-12-22T00:13:17Z
+923,"Saga, Volume 5 (Saga (Collected Editions) #5)",Sequential Art,51.04,Premium (>£40),2,True,https://books.toscrape.com/catalogue/saga-volume-5-saga-collected-editions-5_923/index.html,2026-12-22T00:13:17Z
+921,"Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",Sequential Art,50.4,Premium (>£40),3,True,https://books.toscrape.com/catalogue/rat-queens-vol-3-demons-rat-queens-collected-editions-11-15_921/index.html,2026-12-22T00:13:17Z
+920,"Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",Sequential Art,13.61,Budget (<£20),5,True,https://books.toscrape.com/catalogue/princess-jellyfish-2-in-1-omnibus-vol-01-princess-jellyfish-2-in-1-omnibus-1_920/index.html,2026-12-22T00:13:17Z
+918,"Pop Gun War, Volume 1: Gift",Sequential Art,18.97,Budget (<£20),1,True,https://books.toscrape.com/catalogue/pop-gun-war-volume-1-gift_918/index.html,2026-12-22T00:13:17Z
+916,Patience,Sequential Art,10.16,Budget (<£20),3,True,https://books.toscrape.com/catalogue/patience_916/index.html,2026-12-22T00:13:17Z
+915,"Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)",Sequential Art,15.44,Budget (<£20),4,True,https://books.toscrape.com/catalogue/outcast-vol-1-a-darkness-surrounds-him-outcast-1_915/index.html,2026-12-22T00:13:17Z
+914,orange: The Complete Collection 1 (orange: The Complete Collection #1),Sequential Art,48.41,Premium (>£40),1,True,https://books.toscrape.com/catalogue/orange-the-complete-collection-1-orange-the-complete-collection-1_914/index.html,2026-12-22T00:13:17Z
+907,"Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",Sequential Art,46.91,Premium (>£40),2,True,https://books.toscrape.com/catalogue/lumberjanes-vol-2-friendship-to-the-max-lumberjanes-5-8_907/index.html,2026-12-22T00:13:17Z
+906,"Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",Sequential Art,45.61,Premium (>£40),3,True,https://books.toscrape.com/catalogue/lumberjanes-vol-1-beware-the-kitten-holy-lumberjanes-1-4_906/index.html,2026-12-22T00:13:17Z
+905,Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12),Sequential Art,19.92,Budget (<£20),2,True,https://books.toscrape.com/catalogue/lumberjanes-vol-3-a-terrible-plan-lumberjanes-9-12_905/index.html,2026-12-22T00:13:17Z
+899,"I Hate Fairyland, Vol. 1: Madly Ever After (I Hate Fairyland (Compilations) #1-5)",Sequential Art,29.17,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/i-hate-fairyland-vol-1-madly-ever-after-i-hate-fairyland-compilations-1-5_899/index.html,2026-12-22T00:13:17Z
+898,I am a Hero Omnibus Volume 1,Sequential Art,54.63,Premium (>£40),3,True,https://books.toscrape.com/catalogue/i-am-a-hero-omnibus-volume-1_898/index.html,2026-12-22T00:13:17Z
+895,"Giant Days, Vol. 2 (Giant Days #5-8)",Sequential Art,22.11,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/giant-days-vol-2-giant-days-5-8_895/index.html,2026-12-22T00:13:17Z
+889,Danganronpa Volume 1,Sequential Art,51.99,Premium (>£40),4,True,https://books.toscrape.com/catalogue/danganronpa-volume-1_889/index.html,2026-12-22T00:13:17Z
+887,"Codename Baboushka, Volume 1: The Conclave of Death",Sequential Art,36.72,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/codename-baboushka-volume-1-the-conclave-of-death_887/index.html,2026-12-22T00:13:17Z
+886,Camp Midnight,Sequential Art,17.08,Budget (<£20),4,True,https://books.toscrape.com/catalogue/camp-midnight_886/index.html,2026-12-22T00:13:17Z
+882,"Bitch Planet, Vol. 1: Extraordinary Machine (Bitch Planet (Collected Editions))",Sequential Art,37.92,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/bitch-planet-vol-1-extraordinary-machine-bitch-planet-collected-editions_882/index.html,2026-12-22T00:13:17Z
+860,The Shadow Hero (The Shadow Hero),Sequential Art,33.14,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/the-shadow-hero-the-shadow-hero_860/index.html,2026-12-22T00:13:17Z
+806,"Fables, Vol. 1: Legends in Exile (Fables #1)",Sequential Art,41.62,Premium (>£40),4,True,https://books.toscrape.com/catalogue/fables-vol-1-legends-in-exile-fables-1_806/index.html,2026-12-22T00:13:17Z
+793,Batman: The Long Halloween (Batman),Sequential Art,36.5,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/batman-the-long-halloween-batman_793/index.html,2026-12-22T00:13:17Z
+792,Batman: The Dark Knight Returns (Batman),Sequential Art,15.38,Budget (<£20),5,True,https://books.toscrape.com/catalogue/batman-the-dark-knight-returns-batman_792/index.html,2026-12-22T00:13:17Z
+783,"Wonder Woman: Earth One, Volume One (Wonder Woman: Earth One #1)",Sequential Art,37.34,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/wonder-woman-earth-one-volume-one-wonder-woman-earth-one-1_783/index.html,2026-12-22T00:13:17Z
+778,"We Are Robin, Vol. 1: The Vigilante Business (We Are Robin #1)",Sequential Art,53.9,Premium (>£40),1,True,https://books.toscrape.com/catalogue/we-are-robin-vol-1-the-vigilante-business-we-are-robin-1_778/index.html,2026-12-22T00:13:17Z
+772,Through the Woods,Sequential Art,25.38,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/through-the-woods_772/index.html,2026-12-22T00:13:17Z
+739,Superman Vol. 1: Before Truth (Superman by Gene Luen Yang #1),Sequential Art,11.89,Budget (<£20),5,True,https://books.toscrape.com/catalogue/superman-vol-1-before-truth-superman-by-gene-luen-yang-1_739/index.html,2026-12-22T00:13:17Z
+734,"So Cute It Hurts!!, Vol. 6 (So Cute It Hurts!! #6)",Sequential Art,35.43,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/so-cute-it-hurts-vol-6-so-cute-it-hurts-6_734/index.html,2026-12-22T00:13:17Z
+730,Robin War,Sequential Art,47.82,Premium (>£40),3,True,https://books.toscrape.com/catalogue/robin-war_730/index.html,2026-12-22T00:13:17Z
+729,"Red Hood/Arsenal, Vol. 1: Open for Business (Red Hood/Arsenal #1)",Sequential Art,25.48,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/red-hoodarsenal-vol-1-open-for-business-red-hoodarsenal-1_729/index.html,2026-12-22T00:13:17Z
+721,"Naruto (3-in-1 Edition), Vol. 14: Includes Vols. 40, 41 & 42 (Naruto: Omnibus #14)",Sequential Art,38.39,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/naruto-3-in-1-edition-vol-14-includes-vols-40-41-42-naruto-omnibus-14_721/index.html,2026-12-22T00:13:17Z
+712,Lowriders to the Center of the Earth (Lowriders in Space #2),Sequential Art,51.51,Premium (>£40),2,True,https://books.toscrape.com/catalogue/lowriders-to-the-center-of-the-earth-lowriders-in-space-2_712/index.html,2026-12-22T00:13:17Z
+691,El Deafo,Sequential Art,57.62,Premium (>£40),5,True,https://books.toscrape.com/catalogue/el-deafo_691/index.html,2026-12-22T00:13:17Z
+668,Batman: Europa,Sequential Art,32.01,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/batman-europa_668/index.html,2026-12-22T00:13:17Z
+664,Art Ops Vol. 1,Sequential Art,48.8,Premium (>£40),3,True,https://books.toscrape.com/catalogue/art-ops-vol-1_664/index.html,2026-12-22T00:13:17Z
+659,"Adulthood Is a Myth: A ""Sarah's Scribbles"" Collection",Sequential Art,10.9,Budget (<£20),2,True,https://books.toscrape.com/catalogue/adulthood-is-a-myth-a-sarahs-scribbles-collection_659/index.html,2026-12-22T00:13:17Z
+563,"Fruits Basket, Vol. 9 (Fruits Basket #9)",Sequential Art,33.95,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/fruits-basket-vol-9-fruits-basket-9_563/index.html,2026-12-22T00:13:17Z
+540,Roller Girl,Sequential Art,14.1,Budget (<£20),5,True,https://books.toscrape.com/catalogue/roller-girl_540/index.html,2026-12-22T00:13:17Z
+468,"Fruits Basket, Vol. 7 (Fruits Basket #7)",Sequential Art,19.57,Budget (<£20),1,True,https://books.toscrape.com/catalogue/fruits-basket-vol-7-fruits-basket-7_468/index.html,2026-12-22T00:13:17Z
+427,"Fruits Basket, Vol. 6 (Fruits Basket #6)",Sequential Art,20.96,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/fruits-basket-vol-6-fruits-basket-6_427/index.html,2026-12-22T00:13:17Z
+425,"Death Note, Vol. 6: Give-and-Take (Death Note #6)",Sequential Art,36.39,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/death-note-vol-6-give-and-take-death-note-6_425/index.html,2026-12-22T00:13:17Z
+376,"Fruits Basket, Vol. 5 (Fruits Basket #5)",Sequential Art,16.33,Budget (<£20),1,True,https://books.toscrape.com/catalogue/fruits-basket-vol-5-fruits-basket-5_376/index.html,2026-12-22T00:13:17Z
+368,"Death Note, Vol. 5: Whiteout (Death Note #5)",Sequential Art,52.41,Premium (>£40),1,True,https://books.toscrape.com/catalogue/death-note-vol-5-whiteout-death-note-5_368/index.html,2026-12-22T00:13:17Z
+344,"The Demon Prince of Momochi House, Vol. 4 (The Demon Prince of Momochi House #4)",Sequential Art,27.88,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/the-demon-prince-of-momochi-house-vol-4-the-demon-prince-of-momochi-house-4_344/index.html,2026-12-22T00:13:17Z
+321,"Fruits Basket, Vol. 4 (Fruits Basket #4)",Sequential Art,50.44,Premium (>£40),4,True,https://books.toscrape.com/catalogue/fruits-basket-vol-4-fruits-basket-4_321/index.html,2026-12-22T00:13:17Z
+287,"The Wicked + The Divine, Vol. 3: Commercial Suicide (The Wicked + The Divine)",Sequential Art,14.41,Budget (<£20),3,True,https://books.toscrape.com/catalogue/the-wicked-the-divine-vol-3-commercial-suicide-the-wicked-the-divine_287/index.html,2026-12-22T00:13:17Z
+279,"The Sandman, Vol. 3: Dream Country (The Sandman (volumes) #3)",Sequential Art,55.55,Premium (>£40),5,True,https://books.toscrape.com/catalogue/the-sandman-vol-3-dream-country-the-sandman-volumes-3_279/index.html,2026-12-22T00:13:17Z
+216,"Saga, Volume 3 (Saga (Collected Editions) #3)",Sequential Art,21.57,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/saga-volume-3-saga-collected-editions-3_216/index.html,2026-12-22T00:13:17Z
+207,Prodigy: The Graphic Novel (Legend: The Graphic Novel #2),Sequential Art,43.63,Premium (>£40),3,True,https://books.toscrape.com/catalogue/prodigy-the-graphic-novel-legend-the-graphic-novel-2_207/index.html,2026-12-22T00:13:17Z
+206,Persepolis: The Story of a Childhood (Persepolis #1-2),Sequential Art,39.13,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/persepolis-the-story-of-a-childhood-persepolis-1-2_206/index.html,2026-12-22T00:13:17Z
+203,Original Fake,Sequential Art,31.45,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/original-fake_203/index.html,2026-12-22T00:13:17Z
+164,"Grayson, Vol 3: Nemesis (Grayson #3)",Sequential Art,42.72,Premium (>£40),1,True,https://books.toscrape.com/catalogue/grayson-vol-3-nemesis-grayson-3_164/index.html,2026-12-22T00:13:17Z
+159,"Fruits Basket, Vol. 3 (Fruits Basket #3)",Sequential Art,45.17,Premium (>£40),2,True,https://books.toscrape.com/catalogue/fruits-basket-vol-3-fruits-basket-3_159/index.html,2026-12-22T00:13:17Z
+130,"Black Butler, Vol. 1 (Black Butler #1)",Sequential Art,49.31,Premium (>£40),1,True,https://books.toscrape.com/catalogue/black-butler-vol-1-black-butler-1_130/index.html,2026-12-22T00:13:17Z
+124,Awkward,Sequential Art,38.02,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/awkward_124/index.html,2026-12-22T00:13:17Z
+110,"The Sandman, Vol. 2: The Doll's House (The Sandman (volumes) #2)",Sequential Art,54.81,Premium (>£40),1,True,https://books.toscrape.com/catalogue/the-sandman-vol-2-the-dolls-house-the-sandman-volumes-2_110/index.html,2026-12-22T00:13:17Z
+107,"Saga, Volume 2 (Saga (Collected Editions) #2)",Sequential Art,11.75,Budget (<£20),3,True,https://books.toscrape.com/catalogue/saga-volume-2-saga-collected-editions-2_107/index.html,2026-12-22T00:13:17Z
+100,"Fruits Basket, Vol. 2 (Fruits Basket #2)",Sequential Art,11.64,Budget (<£20),5,True,https://books.toscrape.com/catalogue/fruits-basket-vol-2-fruits-basket-2_100/index.html,2026-12-22T00:13:17Z
+413,The Secret Garden,Classics,15.08,Budget (<£20),4,True,https://books.toscrape.com/catalogue/the-secret-garden_413/index.html,2026-12-22T00:13:17Z
+409,The Metamorphosis,Classics,28.58,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/the-metamorphosis_409/index.html,2026-12-22T00:13:17Z
+353,The Pilgrim's Progress,Classics,50.26,Premium (>£40),2,True,https://books.toscrape.com/catalogue/the-pilgrims-progress_353/index.html,2026-12-22T00:13:17Z
+348,The Hound of the Baskervilles (Sherlock Holmes #5),Classics,14.82,Budget (<£20),2,True,https://books.toscrape.com/catalogue/the-hound-of-the-baskervilles-sherlock-holmes-5_348/index.html,2026-12-22T00:13:17Z
+331,Little Women (Little Women #1),Classics,28.07,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/little-women-little-women-1_331/index.html,2026-12-22T00:13:17Z
+324,Gone with the Wind,Classics,32.49,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/gone-with-the-wind_324/index.html,2026-12-22T00:13:17Z
+316,Candide,Classics,58.63,Premium (>£40),3,True,https://books.toscrape.com/catalogue/candide_316/index.html,2026-12-22T00:13:17Z
+313,Animal Farm,Classics,57.22,Premium (>£40),3,True,https://books.toscrape.com/catalogue/animal-farm_313/index.html,2026-12-22T00:13:17Z
+307,Wuthering Heights,Classics,17.73,Budget (<£20),3,True,https://books.toscrape.com/catalogue/wuthering-heights_307/index.html,2026-12-22T00:13:17Z
+270,The Picture of Dorian Gray,Classics,29.7,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/the-picture-of-dorian-gray_270/index.html,2026-12-22T00:13:17Z
+238,The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition]),Classics,26.78,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/the-complete-stories-and-poems-the-works-of-edgar-allan-poe-cameo-edition_238/index.html,2026-12-22T00:13:17Z
+126,Beowulf,Classics,38.35,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/beowulf_126/index.html,2026-12-22T00:13:17Z
+119,And Then There Were None,Classics,35.01,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/and-then-there-were-none_119/index.html,2026-12-22T00:13:17Z
+84,The Story of Hong Gildong,Classics,43.19,Premium (>£40),4,True,https://books.toscrape.com/catalogue/the-story-of-hong-gildong_84/index.html,2026-12-22T00:13:17Z
+72,The Little Prince,Classics,45.42,Premium (>£40),2,True,https://books.toscrape.com/catalogue/the-little-prince_72/index.html,2026-12-22T00:13:17Z
+49,Sense and Sensibility,Classics,37.46,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/sense-and-sensibility_49/index.html,2026-12-22T00:13:17Z
+37,Of Mice and Men,Classics,47.11,Premium (>£40),2,True,https://books.toscrape.com/catalogue/of-mice-and-men_37/index.html,2026-12-22T00:13:17Z
+17,Emma,Classics,32.93,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/emma_17/index.html,2026-12-22T00:13:17Z
+5,Alice in Wonderland (Alice's Adventures in Wonderland #1),Classics,55.53,Premium (>£40),1,True,https://books.toscrape.com/catalogue/alice-in-wonderland-alices-adventures-in-wonderland-1_5/index.html,2026-12-22T00:13:17Z
+966,Sophie's World,Philosophy,15.94,Budget (<£20),5,True,https://books.toscrape.com/catalogue/sophies-world_966/index.html,2026-12-22T00:13:17Z
+932,The Death of Humanity: and the Case for Life,Philosophy,58.11,Premium (>£40),4,True,https://books.toscrape.com/catalogue/the-death-of-humanity-and-the-case-for-life_932/index.html,2026-12-22T00:13:17Z
+861,The Stranger,Philosophy,17.44,Budget (<£20),4,True,https://books.toscrape.com/catalogue/the-stranger_861/index.html,2026-12-22T00:13:17Z
+538,Proofs of God: Classical Arguments from Tertullian to Barth,Philosophy,54.21,Premium (>£40),1,True,https://books.toscrape.com/catalogue/proofs-of-god-classical-arguments-from-tertullian-to-barth_538/index.html,2026-12-22T00:13:17Z
+527,Kierkegaard: A Christian Missionary to Christians,Philosophy,47.13,Premium (>£40),1,True,https://books.toscrape.com/catalogue/kierkegaard-a-christian-missionary-to-christians_527/index.html,2026-12-22T00:13:17Z
+459,"At The Existentialist Café: Freedom, Being, and apricot cocktails with: Jean-Paul Sartre, Simone de Beauvoir, Albert Camus, Martin Heidegger, Edmund Husserl, Karl Jaspers, Maurice Merleau-Ponty and others",Philosophy,29.93,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/at-the-existentialist-cafe-freedom-being-and-apricot-cocktails-with-jean-paul-sartre-simone-de-beauvoir-albert-camus-martin-heidegger-edmund-husserl-karl-jaspers-maurice-merleau-ponty-and-others_459/index.html,2026-12-22T00:13:17Z
+366,Critique of Pure Reason,Philosophy,20.75,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/critique-of-pure-reason_366/index.html,2026-12-22T00:13:17Z
+106,"Run, Spot, Run: The Ethics of Keeping Pets",Philosophy,20.02,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/run-spot-run-the-ethics-of-keeping-pets_106/index.html,2026-12-22T00:13:17Z
+75,The Nicomachean Ethics,Philosophy,36.34,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/the-nicomachean-ethics_75/index.html,2026-12-22T00:13:17Z
+33,Meditations,Philosophy,25.89,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/meditations_33/index.html,2026-12-22T00:13:17Z
+6,Beyond Good and Evil,Philosophy,43.38,Premium (>£40),1,True,https://books.toscrape.com/catalogue/beyond-good-and-evil_6/index.html,2026-12-22T00:13:17Z
+977,Chase Me (Paris Nights #2),Romance,25.27,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/chase-me-paris-nights-2_977/index.html,2026-12-22T00:13:17Z
+976,Black Dust,Romance,34.53,Mid-Range (£20-£40),5,True,https://books.toscrape.com/catalogue/black-dust_976/index.html,2026-12-22T00:13:17Z
+896,Her Backup Boyfriend (The Sorensen Family #1),Romance,33.97,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/her-backup-boyfriend-the-sorensen-family-1_896/index.html,2026-12-22T00:13:17Z
+893,First and First (Five Boroughs #3),Romance,15.97,Budget (<£20),4,True,https://books.toscrape.com/catalogue/first-and-first-five-boroughs-3_893/index.html,2026-12-22T00:13:17Z
+892,Fifty Shades Darker (Fifty Shades #2),Romance,21.96,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/fifty-shades-darker-fifty-shades-2_892/index.html,2026-12-22T00:13:17Z
+864,The Wedding Dress,Romance,24.12,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/the-wedding-dress_864/index.html,2026-12-22T00:13:17Z
+835,Suddenly in Love (Lake Haven #1),Romance,55.99,Premium (>£40),2,True,https://books.toscrape.com/catalogue/suddenly-in-love-lake-haven-1_835/index.html,2026-12-22T00:13:17Z
+834,Something More Than This,Romance,16.24,Budget (<£20),4,True,https://books.toscrape.com/catalogue/something-more-than-this_834/index.html,2026-12-22T00:13:17Z
+802,Doing It Over (Most Likely To #1),Romance,35.61,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/doing-it-over-most-likely-to-1_802/index.html,2026-12-22T00:13:17Z
+767,The Wedding Pact (The O'Malleys #2),Romance,32.61,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/the-wedding-pact-the-omalleys-2_767/index.html,2026-12-22T00:13:17Z
+700,Hold Your Breath (Search and Rescue #1),Romance,28.82,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/hold-your-breath-search-and-rescue-1_700/index.html,2026-12-22T00:13:17Z
+615,Dirty (Dive Bar #1),Romance,40.83,Premium (>£40),4,True,https://books.toscrape.com/catalogue/dirty-dive-bar-1_615/index.html,2026-12-22T00:13:17Z
+605,Take Me Home Tonight (Rock Star Romance #3),Romance,53.98,Premium (>£40),3,True,https://books.toscrape.com/catalogue/take-me-home-tonight-rock-star-romance-3_605/index.html,2026-12-22T00:13:17Z
+601,Off the Hook (Fishing for Trouble #1),Romance,47.67,Premium (>£40),3,True,https://books.toscrape.com/catalogue/off-the-hook-fishing-for-trouble-1_601/index.html,2026-12-22T00:13:17Z
+584,A Gentleman's Position (Society of Gentlemen #3),Romance,14.75,Budget (<£20),5,True,https://books.toscrape.com/catalogue/a-gentlemans-position-society-of-gentlemen-3_584/index.html,2026-12-22T00:13:17Z
+486,"Sit, Stay, Love",Romance,20.9,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/sit-stay-love_486/index.html,2026-12-22T00:13:17Z
+359,A Girl's Guide to Moving On (New Beginnings #2),Romance,31.3,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/a-girls-guide-to-moving-on-new-beginnings-2_359/index.html,2026-12-22T00:13:17Z
+352,The Perfect Play (Play by Play #1),Romance,59.99,Premium (>£40),3,True,https://books.toscrape.com/catalogue/the-perfect-play-play-by-play-1_352/index.html,2026-12-22T00:13:17Z
+319,Dark Lover (Black Dagger Brotherhood #1),Romance,12.87,Budget (<£20),1,True,https://books.toscrape.com/catalogue/dark-lover-black-dagger-brotherhood-1_319/index.html,2026-12-22T00:13:17Z
+317,Changing the Game (Play by Play #2),Romance,13.38,Budget (<£20),3,True,https://books.toscrape.com/catalogue/changing-the-game-play-by-play-2_317/index.html,2026-12-22T00:13:17Z
+312,A Walk to Remember,Romance,56.43,Premium (>£40),1,True,https://books.toscrape.com/catalogue/a-walk-to-remember_312/index.html,2026-12-22T00:13:17Z
+271,The Purest Hook (Second Circle Tattoos #3),Romance,12.25,Budget (<£20),1,True,https://books.toscrape.com/catalogue/the-purest-hook-second-circle-tattoos-3_271/index.html,2026-12-22T00:13:17Z
+268,The Obsession,Romance,45.43,Premium (>£40),1,True,https://books.toscrape.com/catalogue/the-obsession_268/index.html,2026-12-22T00:13:17Z
+211,Reservations for Two,Romance,11.1,Budget (<£20),3,True,https://books.toscrape.com/catalogue/reservations-for-two_211/index.html,2026-12-22T00:13:17Z
+127,Best of My Love (Fool's Gold #20),Romance,27.41,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/best-of-my-love-fools-gold-20_127/index.html,2026-12-22T00:13:17Z
+96,Where Lightning Strikes (Bleeding Stars #3),Romance,39.77,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/where-lightning-strikes-bleeding-stars-3_96/index.html,2026-12-22T00:13:17Z
+88,This One Moment (Pushing Limits #1),Romance,48.71,Premium (>£40),1,True,https://books.toscrape.com/catalogue/this-one-moment-pushing-limits-1_88/index.html,2026-12-22T00:13:17Z
+47,"Rhythm, Chord & Malykhin",Romance,28.34,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/rhythm-chord-malykhin_47/index.html,2026-12-22T00:13:17Z
+35,My Perfect Mistake (Over the Top #1),Romance,38.92,Mid-Range (£20-£40),2,True,https://books.toscrape.com/catalogue/my-perfect-mistake-over-the-top-1_35/index.html,2026-12-22T00:13:17Z
+29,Listen to Me (Fusion #1),Romance,58.99,Premium (>£40),3,True,https://books.toscrape.com/catalogue/listen-to-me-fusion-1_29/index.html,2026-12-22T00:13:17Z
+26,Imperfect Harmony,Romance,34.74,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/imperfect-harmony_26/index.html,2026-12-22T00:13:17Z
+18,Fighting Fate (Fighting #6),Romance,39.24,Mid-Range (£20-£40),3,True,https://books.toscrape.com/catalogue/fighting-fate-fighting-6_18/index.html,2026-12-22T00:13:17Z
+15,Deep Under (Walker Security #1),Romance,47.09,Premium (>£40),5,True,https://books.toscrape.com/catalogue/deep-under-walker-security-1_15/index.html,2026-12-22T00:13:17Z
+12,Charity's Cross (Charles Towne Belles #4),Romance,41.24,Premium (>£40),1,True,https://books.toscrape.com/catalogue/charitys-cross-charles-towne-belles-4_12/index.html,2026-12-22T00:13:17Z
+9,Bounty (Colorado Mountain #7),Romance,37.26,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/bounty-colorado-mountain-7_9/index.html,2026-12-22T00:13:17Z
+814,I Had a Nice Time And Other Lies...: How to find love & sh*t like that,Womens Fiction,57.36,Premium (>£40),4,True,https://books.toscrape.com/catalogue/i-had-a-nice-time-and-other-lies-how-to-find-love-sht-like-that_814/index.html,2026-12-22T00:13:17Z
+644,Will You Won't You Want Me?,Womens Fiction,13.86,Budget (<£20),3,True,https://books.toscrape.com/catalogue/will-you-wont-you-want-me_644/index.html,2026-12-22T00:13:17Z
+594,Keep Me Posted,Womens Fiction,20.46,Mid-Range (£20-£40),4,True,https://books.toscrape.com/catalogue/keep-me-posted_594/index.html,2026-12-22T00:13:17Z
+592,Grey (Fifty Shades #4),Womens Fiction,48.49,Premium (>£40),4,True,https://books.toscrape.com/catalogue/grey-fifty-shades-4_592/index.html,2026-12-22T00:13:17Z
+478,Meternity,Womens Fiction,43.58,Premium (>£40),3,True,https://books.toscrape.com/catalogue/meternity_478/index.html,2026-12-22T00:13:17Z
+341,Some Women,Womens Fiction,13.73,Budget (<£20),5,True,https://books.toscrape.com/catalogue/some-women_341/index.html,2026-12-22T00:13:17Z
+340,Shopaholic Ties the Knot (Shopaholic #3),Womens Fiction,48.39,Premium (>£40),5,True,https://books.toscrape.com/catalogue/shopaholic-ties-the-knot-shopaholic-3_340/index.html,2026-12-22T00:13:17Z
+315,Can You Keep a Secret?,Womens Fiction,21.94,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/can-you-keep-a-secret_315/index.html,2026-12-22T00:13:17Z
+292,Twenties Girl,Womens Fiction,42.8,Premium (>£40),2,True,https://books.toscrape.com/catalogue/twenties-girl_292/index.html,2026-12-22T00:13:17Z
+286,The Undomestic Goddess,Womens Fiction,45.75,Premium (>£40),4,True,https://books.toscrape.com/catalogue/the-undomestic-goddess_286/index.html,2026-12-22T00:13:17Z
+265,The Nanny Diaries (Nanny #1),Womens Fiction,52.53,Premium (>£40),5,True,https://books.toscrape.com/catalogue/the-nanny-diaries-nanny-1_265/index.html,2026-12-22T00:13:17Z
+243,The Devil Wears Prada (The Devil Wears Prada #1),Womens Fiction,44.29,Premium (>£40),1,True,https://books.toscrape.com/catalogue/the-devil-wears-prada-the-devil-wears-prada-1_243/index.html,2026-12-22T00:13:17Z
+224,Something Borrowed (Darcy & Rachel #1),Womens Fiction,48.96,Premium (>£40),5,True,https://books.toscrape.com/catalogue/something-borrowed-darcy-rachel-1_224/index.html,2026-12-22T00:13:17Z
+223,Something Blue (Darcy & Rachel #2),Womens Fiction,54.62,Premium (>£40),1,True,https://books.toscrape.com/catalogue/something-blue-darcy-rachel-2_223/index.html,2026-12-22T00:13:17Z
+173,I've Got Your Number,Womens Fiction,19.69,Budget (<£20),1,True,https://books.toscrape.com/catalogue/ive-got-your-number_173/index.html,2026-12-22T00:13:17Z
+63,The Edge of Reason (Bridget Jones #2),Womens Fiction,19.18,Budget (<£20),4,True,https://books.toscrape.com/catalogue/the-edge-of-reason-bridget-jones-2_63/index.html,2026-12-22T00:13:17Z
+10,Bridget Jones's Diary (Bridget Jones #1),Womens Fiction,29.82,Mid-Range (£20-£40),1,True,https://books.toscrape.com/catalogue/bridget-joness-diary-bridget-jones-1_10/index.html,2026-12-22T00:13:17Z

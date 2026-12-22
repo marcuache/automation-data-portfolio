@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>n8n Automation Architecture — Lead Intake & CRM Sync</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f4f6f9;
+      color: #1e293b;
+      padding: 36px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .canvas {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 36px 40px;
+      max-width: 1120px;
+      width: 100%;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 32px;
+      background: rgba(255,255,255,0.92);
+      padding: 14px 18px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+    }
+    .header h1 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .header p {
+      font-size: 13px;
+      color: #475569;
+      margin-top: 4px;
+    }
+    .badge {
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 18px;
+      align-items: center;
+    }
+    .col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .node {
+      background: #ffffff;
+      border: 2px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 14px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+      position: relative;
+    }
+    .node.trigger { border-color: #6366f1; }
+    .node.logic { border-color: #f59e0b; }
+    .node.success { border-color: #10b981; }
+    .node.notify { border-color: #0ea5e9; }
+    .node.error { border-color: #ef4444; background: #fef2f2; }
+    .node-type {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748b;
+      margin-bottom: 4px;
+    }
+    .node.error .node-type { color: #b91c1c; }
+    .node-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+    .node-desc {
+      font-size: 12px;
+      color: #475569;
+      line-height: 1.4;
+    }
+    .arrow-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+    .arrow-tag.ok { background: #dcfce7; color: #166534; }
+    .arrow-tag.bad { background: #fee2e2; color: #991b1b; }
+    .footer {
+      margin-top: 28px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: rgba(255,255,255,0.92);
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      font-size: 12px;
+      color: #334155;
+    }
+    .footer span {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="header">
+      <div>
+        <h1>Automated Lead Intake, Validation &amp; CRM Sync (n8n)</h1>
+        <p>Zero-loss webhook pipeline with input sanitization, retry logic, and Slack routing</p>
+      </div>
+      <div class="badge">Production Pattern • Retry &amp; Error Handling</div>
+    </div>
+
+    <div class="flow">
+      <div class="col">
+        <div class="node trigger">
+          <div class="node-type">1. Trigger</div>
+          <div class="node-title">Webhook (POST)</div>
+          <div class="node-desc">Receives form / Typeform / landing page lead JSON in real time.</div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="node logic">
+          <div class="node-type">2. Transform (JS)</div>
+          <div class="node-title">Validate &amp; Enrich</div>
+          <div class="node-desc">Normalizes email, checks format, extracts domain, scores priority (High / Med / Std).</div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="node logic">
+          <div class="node-type">3. Router</div>
+          <div class="node-title">IF Valid Payload</div>
+          <div class="node-desc">Splits clean records from malformed submissions before touching CRM.</div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="node success">
+          <div class="arrow-tag ok">True → Clean Data</div>
+          <div class="node-type">4a. Storage &amp; CRM</div>
+          <div class="node-title">Sheets + HubSpot API</div>
+          <div class="node-desc">Appends audit row to Google Sheets and upserts contact in HubSpot (3x retry enabled).</div>
+        </div>
+        <div class="node error">
+          <div class="arrow-tag bad">False → Invalid</div>
+          <div class="node-type">4b. Error Handler</div>
+          <div class="node-title">Respond HTTP 400</div>
+          <div class="node-desc">Rejects bad payload cleanly with exact validation reason; prevents dirty CRM data.</div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="node notify">
+          <div class="node-type">5. Alerting</div>
+          <div class="node-title">IF High Priority → Slack</div>
+          <div class="node-desc">Sends instant #sales-alerts ping for budgets &ge; $2,000/mo, then returns HTTP 200 OK.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>Stack: n8n</span>
+      <span>REST APIs &amp; Webhooks</span>
+      <span>JavaScript Validation</span>
+      <span>Google Sheets</span>
+      <span>HubSpot CRM</span>
+      <span>Slack Alerts</span>
+      <span>3x API Retry Policy</span>
+    </div>
+  </div>
+</body>
+</html>

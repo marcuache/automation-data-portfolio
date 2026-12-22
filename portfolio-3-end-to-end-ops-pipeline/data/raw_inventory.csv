@@ -1,0 +1,14 @@
+sku,item_name,category,quantity,reorder_point,unit_cost_usd,expiry_date,location
+BIO-101,ECG Electrodes (Pack 50),Consumables,12,25,18.50,2027-01-10,ICU-Storage-A
+BIO-102,Infusion Pump Tubing Set,Consumables,45,20,12.00,15/03/2027,ER-Supply-B
+BIO-101,ECG Electrodes (Pack 50),Consumables,12,25,18.50,2027-01-10,ICU-Storage-A
+BIO-103,SpO2 Sensor Adult Reusable,Sensors,4,8,85.00,2028-06-01,Biomed-Lab
+BIO-104,Nitrile Exam Gloves (Box 100),PPE,180,50,9.25,12-20-2026,Central-Warehouse
+BIO-105,Ventilator Bacterial Filter,Respiratory,8,15,24.00,2027-01-05,ICU-Storage-A
+BIO-106,Defibrillator Pads Adult,Emergency,6,10,42.00,2027-02-18,ER-Supply-B
+BIO-107,Ultrasound Gel 250ml,Imaging,30,15,6.50,2027-09-30,Radiology-1
+BIO-108,Syringe 10ml Luer Lock (Box),Consumables,14,30,14.75,2027-01-15,Central-Warehouse
+BIO-109,Pulse Oximeter Handheld,Equipment,3,2,210.00,2030-01-01,Biomed-Lab
+BIO-110,Nebulizer Mask Kit,Respiratory,22,20,7.80,2026-12-18,ER-Supply-B
+BIO-111,Sterile Gauze Swabs (Pack),Consumables,95,40,5.40,2027-11-12,Central-Warehouse
+BIO-112,Blood Pressure Cuff Adult,Sensors,9,10,34.00,2029-04-01,Outpatient-2

@@ -1,0 +1,9 @@
+{
+  "status": "success",
+  "run_timestamp_utc": "2026-12-22T00:13:17Z",
+  "duration_seconds": 10.18,
+  "categories_processed": 8,
+  "pages_fetched": 14,
+  "total_records_exported": 211,
+  "errors": []
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Automated Inventory &amp; Risk Pipeline Report</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: #0f172a; padding: 32px; }
+    .wrap { max-width: 1100px; margin: 0 auto; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 28px 32px; box-shadow: 0 8px 24px rgba(15,23,42,0.05); }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+    .top h1 { font-size: 20px; font-weight: 700; }
+    .top p { font-size: 13px; color: #475569; margin-top: 4px; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+    .kpi { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; }
+    .kpi .label { font-size: 12px; color: #64748b; font-weight: 600; }
+    .kpi .val { font-size: 22px; font-weight: 700; margin-top: 6px; }
+    .kpi.warn .val { color: #b45309; }
+    .kpi.danger .val { color: #b91c1c; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e2e8f0; }
+    th { background: #f1f5f9; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: #475569; }
+    .pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Automated Inventory &amp; Expiry Risk Pipeline</h1>
+        <p>Cleaned CSV + Risk Classification + Webhook Alert Payload (Ref Date: 2026-12-22)</p>
+      </div>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><div class="label">Total Active SKUs</div><div class="val">12</div></div>
+      <div class="kpi"><div class="label">Total Inventory Value</div><div class="val">$5,233.10</div></div>
+      <div class="kpi danger"><div class="label">Expired / Expiring (&le;30d)</div><div class="val">5 SKUs</div></div>
+      <div class="kpi warn"><div class="label">Low Stock Alerts</div><div class="val">3 SKUs</div></div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>SKU</th><th>Item</th><th>Category</th><th>Location</th>
+          <th>Qty / Reorder</th><th>Value</th><th>Expiry (Days)</th><th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>BIO-110</strong></td><td>Nebulizer Mask Kit</td><td>Respiratory</td><td>ER-Supply-B</td><td>22 / 20</td><td>$171.60</td><td>2026-12-18 (-4d)</td><td><span class='pill' style='background:#fee2e2;color:#991b1b'>EXPIRED</span></td></tr><tr><td><strong>BIO-104</strong></td><td>Nitrile Exam Gloves (Box 100)</td><td>PPE</td><td>Central-Warehouse</td><td>180 / 50</td><td>$1,665.00</td><td>2026-12-20 (-2d)</td><td><span class='pill' style='background:#fee2e2;color:#991b1b'>EXPIRED</span></td></tr><tr><td><strong>BIO-105</strong></td><td>Ventilator Bacterial Filter</td><td>Respiratory</td><td>ICU-Storage-A</td><td>8 / 15</td><td>$192.00</td><td>2027-01-05 (14d)</td><td><span class='pill' style='background:#fef3c7;color:#92400e'>EXPIRING_SOON</span></td></tr><tr><td><strong>BIO-101</strong></td><td>ECG Electrodes (Pack 50)</td><td>Consumables</td><td>ICU-Storage-A</td><td>12 / 25</td><td>$222.00</td><td>2027-01-10 (19d)</td><td><span class='pill' style='background:#fef3c7;color:#92400e'>EXPIRING_SOON</span></td></tr><tr><td><strong>BIO-108</strong></td><td>Syringe 10ml Luer Lock (Box)</td><td>Consumables</td><td>Central-Warehouse</td><td>14 / 30</td><td>$206.50</td><td>2027-01-15 (24d)</td><td><span class='pill' style='background:#fef3c7;color:#92400e'>EXPIRING_SOON</span></td></tr><tr><td><strong>BIO-106</strong></td><td>Defibrillator Pads Adult</td><td>Emergency</td><td>ER-Supply-B</td><td>6 / 10</td><td>$252.00</td><td>2027-02-18 (58d)</td><td><span class='pill' style='background:#dbeafe;color:#1e40af'>LOW_STOCK</span></td></tr><tr><td><strong>BIO-103</strong></td><td>SpO2 Sensor Adult Reusable</td><td>Sensors</td><td>Biomed-Lab</td><td>4 / 8</td><td>$340.00</td><td>2028-06-01 (527d)</td><td><span class='pill' style='background:#dbeafe;color:#1e40af'>LOW_STOCK</span></td></tr><tr><td><strong>BIO-112</strong></td><td>Blood Pressure Cuff Adult</td><td>Sensors</td><td>Outpatient-2</td><td>9 / 10</td><td>$306.00</td><td>2029-04-01 (831d)</td><td><span class='pill' style='background:#dbeafe;color:#1e40af'>LOW_STOCK</span></td></tr><tr><td><strong>BIO-102</strong></td><td>Infusion Pump Tubing Set</td><td>Consumables</td><td>ER-Supply-B</td><td>45 / 20</td><td>$540.00</td><td>2027-03-15 (83d)</td><td><span class='pill' style='background:#dcfce7;color:#166534'>HEALTHY</span></td></tr><tr><td><strong>BIO-107</strong></td><td>Ultrasound Gel 250ml</td><td>Imaging</td><td>Radiology-1</td><td>30 / 15</td><td>$195.00</td><td>2027-09-30 (282d)</td><td><span class='pill' style='background:#dcfce7;color:#166534'>HEALTHY</span></td></tr><tr><td><strong>BIO-111</strong></td><td>Sterile Gauze Swabs (Pack)</td><td>Consumables</td><td>Central-Warehouse</td><td>95 / 40</td><td>$513.00</td><td>2027-11-12 (325d)</td><td><span class='pill' style='background:#dcfce7;color:#166534'>HEALTHY</span></td></tr><tr><td><strong>BIO-109</strong></td><td>Pulse Oximeter Handheld</td><td>Equipment</td><td>Biomed-Lab</td><td>3 / 2</td><td>$630.00</td><td>2030-01-01 (1106d)</td><td><span class='pill' style='background:#dcfce7;color:#166534'>HEALTHY</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

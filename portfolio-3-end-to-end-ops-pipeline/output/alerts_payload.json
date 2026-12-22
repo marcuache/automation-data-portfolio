@@ -1,0 +1,117 @@
+{
+  "generated_at_utc": "2026-12-22T15:12:02Z",
+  "reference_date": "2026-12-22",
+  "summary": {
+    "total_skus": 12,
+    "expired_count": 2,
+    "expiring_soon_count": 3,
+    "low_stock_count": 3,
+    "at_risk_inventory_usd": 2457.1
+  },
+  "action_items": [
+    {
+      "sku": "BIO-110",
+      "item_name": "Nebulizer Mask Kit",
+      "category": "Respiratory",
+      "quantity": 22,
+      "reorder_point": 20,
+      "unit_cost_usd": 7.8,
+      "total_value_usd": 171.6,
+      "expiry_date": "2026-12-18",
+      "days_until_expiry": -4,
+      "alert_status": "EXPIRED",
+      "location": "ER-Supply-B"
+    },
+    {
+      "sku": "BIO-104",
+      "item_name": "Nitrile Exam Gloves (Box 100)",
+      "category": "PPE",
+      "quantity": 180,
+      "reorder_point": 50,
+      "unit_cost_usd": 9.25,
+      "total_value_usd": 1665.0,
+      "expiry_date": "2026-12-20",
+      "days_until_expiry": -2,
+      "alert_status": "EXPIRED",
+      "location": "Central-Warehouse"
+    },
+    {
+      "sku": "BIO-105",
+      "item_name": "Ventilator Bacterial Filter",
+      "category": "Respiratory",
+      "quantity": 8,
+      "reorder_point": 15,
+      "unit_cost_usd": 24.0,
+      "total_value_usd": 192.0,
+      "expiry_date": "2027-01-05",
+      "days_until_expiry": 14,
+      "alert_status": "EXPIRING_SOON",
+      "location": "ICU-Storage-A"
+    },
+    {
+      "sku": "BIO-101",
+      "item_name": "ECG Electrodes (Pack 50)",
+      "category": "Consumables",
+      "quantity": 12,
+      "reorder_point": 25,
+      "unit_cost_usd": 18.5,
+      "total_value_usd": 222.0,
+      "expiry_date": "2027-01-10",
+      "days_until_expiry": 19,
+      "alert_status": "EXPIRING_SOON",
+      "location": "ICU-Storage-A"
+    },
+    {
+      "sku": "BIO-108",
+      "item_name": "Syringe 10ml Luer Lock (Box)",
+      "category": "Consumables",
+      "quantity": 14,
+      "reorder_point": 30,
+      "unit_cost_usd": 14.75,
+      "total_value_usd": 206.5,
+      "expiry_date": "2027-01-15",
+      "days_until_expiry": 24,
+      "alert_status": "EXPIRING_SOON",
+      "location": "Central-Warehouse"
+    },
+    {
+      "sku": "BIO-106",
+      "item_name": "Defibrillator Pads Adult",
+      "category": "Emergency",
+      "quantity": 6,
+      "reorder_point": 10,
+      "unit_cost_usd": 42.0,
+      "total_value_usd": 252.0,
+      "expiry_date": "2027-02-18",
+      "days_until_expiry": 58,
+      "alert_status": "LOW_STOCK",
+      "location": "ER-Supply-B"
+    },
+    {
+      "sku": "BIO-103",
+      "item_name": "SpO2 Sensor Adult Reusable",
+      "category": "Sensors",
+      "quantity": 4,
+      "reorder_point": 8,
+      "unit_cost_usd": 85.0,
+      "total_value_usd": 340.0,
+      "expiry_date": "2028-06-01",
+      "days_until_expiry": 527,
+      "alert_status": "LOW_STOCK",
+      "location": "Biomed-Lab"
+    },
+    {
+      "sku": "BIO-112",
+      "item_name": "Blood Pressure Cuff Adult",
+      "category": "Sensors",
+      "quantity": 9,
+      "reorder_point": 10,
+      "unit_cost_usd": 34.0,
+      "total_value_usd": 306.0,
+      "expiry_date": "2029-04-01",
+      "days_until_expiry": 831,
+      "alert_status": "LOW_STOCK",
+      "location": "Outpatient-2"
+    }
+  ]
+}
