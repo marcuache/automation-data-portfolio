@@ -15,3 +15,7 @@ Production-style automation workflows, Python web scraping & ETL pipelines, and 
 ### 3. [End-to-End Inventory Cleaning, Expiry Risk & Automated Alert Pipeline](./portfolio-3-end-to-end-ops-pipeline)
 - **Stack:** Python, ETL, Data Sanitization, JSON Webhooks, HTML Reporting
 - **What it does:** Normalizes mixed date formats, deduplicates SKUs, classifies operational risk (`EXPIRED`, `EXPIRING_SOON`, `LOW_STOCK`, `HEALTHY`), generates a webhook-ready alert payload, and renders a standalone executive HTML report.
+
+### 4. [Mobile-First Conversion Landing Page & End-to-End UTM Attribution](./portfolio-4-conversion-landing-utm)
+- **Stack:** HTML5, CSS3, Vanilla JavaScript, UTM Attribution (`sessionStorage`)
+- **What it does:** Fast, responsive B2B conversion landing page (`MedFlow Ops`) with a working UTM persistence script that captures campaign parameters on load, preserves them across interactions, injects them into hidden form fields, and provides a live verification drawer.
