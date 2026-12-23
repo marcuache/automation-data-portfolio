@@ -1,13 +1,35 @@
 /**
- * End-to-End UTM Attribution & Form Submission Handler
- * Captures UTM parameters from URL query string, persists them across
- * navigation in sessionStorage, appends them to CTA links, and injects
- * them into hidden form inputs.
+ * End-to-End UTM Attribution, Form Handling & IntersectionObserver Reveals
  */
 
 (function () {
   const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
   const STORAGE_KEY = "medflow_utm_params";
+
+  // Enable progressive scroll reveal only when JS is active
+  document.documentElement.classList.add("js-ready");
+
+  function initScrollReveals() {
+    const targets = document.querySelectorAll(".reveal");
+    if (!("IntersectionObserver" in window)) {
+      targets.forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    targets.forEach((el) => observer.observe(el));
+  }
 
   function readQueryUtms() {
     const params = new URLSearchParams(window.location.search);
@@ -32,7 +54,7 @@
     try {
       sessionStorage.setItem(STORAGE_KEY, JSON.stringify(utms));
     } catch {
-      // Ignore storage restrictions in private mode
+      // Ignore storage restrictions
     }
   }
 
@@ -45,22 +67,10 @@
       saveUtms(active);
     }
 
-    // Populate hidden form fields
     UTM_KEYS.forEach((key) => {
       const el = document.getElementById(key);
       if (el) el.value = active[key] || "";
     });
-
-    // Append active UTMs to CTA links that preserve query params
-    if (Object.keys(active).length > 0) {
-      document.querySelectorAll("a.utm-link").forEach((link) => {
-        const href = link.getAttribute("href") || "";
-        if (href.startsWith("#")) return;
-        const url = new URL(href, window.location.origin);
-        Object.entries(active).forEach(([k, v]) => url.searchParams.set(k, v));
-        link.setAttribute("href", url.toString());
-      });
-    }
 
     const debugEl = document.getElementById("utmDebugOutput");
     const toggleEl = document.getElementById("utmToggle");
@@ -79,7 +89,6 @@
     return active;
   }
 
-  // Form validation & submission preview
   const form = document.getElementById("auditForm");
   const feedback = document.getElementById("formFeedback");
 
@@ -99,11 +108,10 @@
       const activeUtms = syncUtms();
       const sourceLabel = activeUtms.utm_source ? ` (source: ${activeUtms.utm_source})` : "";
       feedback.className = "form-feedback";
-      feedback.textContent = `Audit request captured for ${name}${sourceLabel}. Ready for CRM/webhook handoff.`;
+      feedback.textContent = `Audit request captured for ${name}${sourceLabel}. Ready for CRM handoff.`;
     });
   }
 
-  // Inspector drawer toggle + ad click simulator
   const toggleBtn = document.getElementById("utmToggle");
   const panel = document.getElementById("utmPanel");
   const simBtn = document.getElementById("simulateUtmBtn");
@@ -125,5 +133,6 @@
     });
   }
 
+  initScrollReveals();
   syncUtms();
 })();

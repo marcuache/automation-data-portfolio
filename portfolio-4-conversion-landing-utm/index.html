@@ -3,185 +3,240 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MedFlow Ops — Automated Clinic Inventory &amp; Workflow Operations</title>
-  <meta name="description" content="Eliminate manual spreadsheets, stockouts, and expired inventory across multi-site clinics with automated alerts and real-time reporting." />
+  <title>MedFlow Ops — Clinical Supply &amp; Workflow Architecture</title>
+  <meta name="description" content="Eliminate manual spreadsheets, stockouts, and expired inventory across multi-site clinics with automated alerts and real-time attribution." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-row">
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <header class="island-nav-wrap">
+    <nav class="island-nav" aria-label="Primary">
       <a href="#top" class="brand">
-        <span class="brand-mark" aria-hidden="true">M</span>
-        <span>MedFlow Ops</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MedFlow</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#how-it-works">How it works</a>
-        <a href="#results">Results</a>
-        <a href="#audit" class="btn btn-sm btn-primary utm-link">Book Free Audit</a>
-      </nav>
-    </div>
+      <div class="nav-items">
+        <a href="#architecture">Architecture</a>
+        <a href="#outcomes">Outcomes</a>
+        <a href="#audit" class="btn-pill btn-pill-sm utm-link">
+          <span>Book Audit</span>
+          <span class="btn-circle" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </nav>
   </header>
 
   <main id="top">
+    <!-- Editorial Split Hero -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">For Outpatient Clinics &amp; Medical Groups</p>
-          <h1>Stop losing supplies to expired stock and manual spreadsheets.</h1>
+      <div class="container hero-split">
+        <div class="hero-copy reveal">
+          <span class="eyebrow-pill">Outpatient &amp; Multi-Site Clinics</span>
+          <h1>
+            Stop losing clinical supplies to <em>silent</em> expiry and manual sheets.
+          </h1>
           <p class="lead">
-            MedFlow Ops connects your existing intake forms, inventory logs, and supplier reorders into one automated pipeline—giving operations leads real-time visibility in under 7 days.
+            MedFlow connects your existing intake logs, supplier reorders, and attribution pipelines into one quiet, automated operating layer—without replacing your EHR.
           </p>
           <div class="hero-actions">
-            <a href="#audit" class="btn btn-primary utm-link">Request Free Workflow Audit</a>
-            <a href="#how-it-works" class="btn btn-ghost">See 3-step setup</a>
+            <a href="#audit" class="btn-pill btn-pill-lg utm-link">
+              <span>Request Workflow Audit</span>
+              <span class="btn-circle" aria-hidden="true">↗</span>
+            </a>
+            <a href="#architecture" class="link-editorial">Explore the pipeline</a>
           </div>
-          <ul class="trust-row">
-            <li>No rip-and-replace ERP required</li>
-            <li>Live in 7 business days</li>
-            <li>Automated 30-day expiry alerts</li>
-          </ul>
+          <div class="hero-footnotes">
+            <span>01 / Live in 7 business days</span>
+            <span>02 / Automated 30-day expiry alerts</span>
+            <span>03 / End-to-end UTM attribution</span>
+          </div>
         </div>
 
-        <aside class="hero-card" aria-label="Live Operational Snapshot">
-          <div class="card-head">
-            <span class="card-title">Weekly Risk Summary</span>
-            <span class="status-pill">Automated Sync</span>
-          </div>
-          <div class="metric-grid">
-            <div class="metric">
-              <span class="metric-label">Expired / &le;30d</span>
-              <strong class="metric-val danger">5 SKUs</strong>
+        <!-- Double-Bezel Hardware-Style Operational Card -->
+        <aside class="bezel-outer hero-visual reveal" aria-label="Live Operational Snapshot">
+          <div class="bezel-inner snapshot-core">
+            <div class="snapshot-top">
+              <div>
+                <span class="mono-label">LIVE TELEMETRY • UNIT 04</span>
+                <h2 class="snapshot-title">Weekly Risk Digest</h2>
+              </div>
+              <span class="live-dot-badge"><i aria-hidden="true"></i>Synced</span>
             </div>
-            <div class="metric">
-              <span class="metric-label">Low Stock Alerts</span>
-              <strong class="metric-val warn">3 SKUs</strong>
+
+            <div class="snapshot-kpis">
+              <div class="kpi-tile">
+                <span class="kpi-caption">Expired / &le;30d</span>
+                <strong class="kpi-num is-danger">05 SKUs</strong>
+              </div>
+              <div class="kpi-tile">
+                <span class="kpi-caption">Value Protected</span>
+                <strong class="kpi-num">$2,457</strong>
+              </div>
+              <div class="kpi-tile">
+                <span class="kpi-caption">Hours Reclaimed</span>
+                <strong class="kpi-num is-emerald">6.5 hrs/wk</strong>
+              </div>
             </div>
-            <div class="metric">
-              <span class="metric-label">Value Protected</span>
-              <strong class="metric-val">$2,457</strong>
-            </div>
-            <div class="metric">
-              <span class="metric-label">Manual Hours Saved</span>
-              <strong class="metric-val ok">6.5 hrs/wk</strong>
-            </div>
-          </div>
-          <div class="mini-table">
-            <div class="mini-row">
-              <span>BIO-105 • Ventilator Filter</span>
-              <span class="tag tag-warn">14d left</span>
-            </div>
-            <div class="mini-row">
-              <span>BIO-110 • Nebulizer Mask Kit</span>
-              <span class="tag tag-danger">Expired</span>
-            </div>
-            <div class="mini-row">
-              <span>BIO-103 • SpO2 Sensor</span>
-              <span class="tag tag-info">Reorder</span>
+
+            <div class="ledger-list">
+              <div class="ledger-row">
+                <div class="ledger-left">
+                  <span class="mono-sku">BIO-105</span>
+                  <span class="ledger-name">Ventilator Bacterial Filter</span>
+                </div>
+                <span class="ledger-status status-amber">14d left</span>
+              </div>
+              <div class="ledger-row">
+                <div class="ledger-left">
+                  <span class="mono-sku">BIO-110</span>
+                  <span class="ledger-name">Nebulizer Mask Kit</span>
+                </div>
+                <span class="ledger-status status-red">Expired</span>
+              </div>
+              <div class="ledger-row">
+                <div class="ledger-left">
+                  <span class="mono-sku">BIO-103</span>
+                  <span class="ledger-name">SpO2 Reusable Sensor</span>
+                </div>
+                <span class="ledger-status status-sage">Reorder queued</span>
+              </div>
             </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <section id="results" class="metrics-band">
-      <div class="container band-grid">
-        <div>
-          <strong>42%</strong>
-          <span>Reduction in expired consumables within 60 days</span>
+    <!-- Editorial Outcomes Strip -->
+    <section id="outcomes" class="outcomes-section">
+      <div class="container outcomes-grid reveal">
+        <div class="outcome-item">
+          <span class="outcome-num">42%</span>
+          <p>Average reduction in expired consumables within the first 60 days.</p>
         </div>
-        <div>
-          <strong>&lt; 2 min</strong>
-          <span>Daily Slack &amp; email digest for supply managers</span>
+        <div class="outcome-item">
+          <span class="outcome-num">&lt; 2m</span>
+          <p>Daily Slack &amp; email briefing delivered to clinic operations leads.</p>
         </div>
-        <div>
-          <strong>100%</strong>
-          <span>Attribution preserved from ad click to audit booking</span>
+        <div class="outcome-item">
+          <span class="outcome-num">100%</span>
+          <p>Campaign UTM attribution preserved from paid ad click to audit booking.</p>
         </div>
       </div>
     </section>
 
-    <section id="how-it-works" class="section">
+    <!-- Asymmetrical Bento Architecture -->
+    <section id="architecture" class="section-spacious">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Simple Implementation</p>
-          <h2>Built around the tools your team already uses</h2>
+        <div class="section-intro reveal">
+          <span class="eyebrow-pill">System Architecture</span>
+          <h2>Designed around the spreadsheets your staff <em>already</em> trusts.</h2>
         </div>
-        <div class="steps-grid">
-          <article class="step-card">
-            <span class="step-num">01</span>
-            <h3>Connect &amp; Clean</h3>
-            <p>We ingest your messy CSVs, Google Sheets, or Airtable logs—standardizing SKUs, dates, and reorder thresholds automatically.</p>
+
+        <div class="bento-grid">
+          <article class="bezel-outer bento-featured reveal">
+            <div class="bezel-inner bento-core">
+              <div class="bento-meta">
+                <span class="mono-label">STAGE 01 • INGESTION &amp; NORMALIZATION</span>
+              </div>
+              <h3>Messy CSVs and intake logs turned into a single source of truth.</h3>
+              <p>
+                Whether your clinics export from legacy hospital ERPs, Google Sheets, or Airtable, our Python &amp; n8n layer standardizes mixed date formats, deduplicates SKUs, and flags anomalies before anyone opens a report.
+              </p>
+              <div class="bento-tags">
+                <span>Python ETL</span>
+                <span>SKU Deduplication</span>
+                <span>Zero Manual Copy-Paste</span>
+              </div>
+            </div>
           </article>
-          <article class="step-card">
-            <span class="step-num">02</span>
-            <h3>Automate Alerts</h3>
-            <p>Low-stock and 30-day expiry triggers route directly to Slack, email, or your procurement queue with zero manual checking.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-num">03</span>
-            <h3>Track Every Lead &amp; Metric</h3>
-            <p>Executive dashboards and end-to-end UTM tracking ensure you see both operational savings and campaign ROI.</p>
-          </article>
+
+          <div class="bento-stack">
+            <article class="bezel-outer reveal">
+              <div class="bezel-inner bento-core">
+                <span class="mono-label">STAGE 02 • PROACTIVE ROUTING</span>
+                <h3>30-day expiry &amp; reorder triggers.</h3>
+                <p>Threshold rules route urgent items straight to procurement on Slack or email with exact lot value at risk.</p>
+              </div>
+            </article>
+
+            <article class="bezel-outer reveal">
+              <div class="bezel-inner bento-core">
+                <span class="mono-label">STAGE 03 • ATTRIBUTION</span>
+                <h3>Zero-loss UTM campaign tracking.</h3>
+                <p>Every paid-traffic audit request retains its original source, medium, and campaign all the way into your CRM.</p>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="audit" class="section section-alt">
-      <div class="container checkout-grid">
-        <div>
-          <p class="eyebrow">Step 1 of 1 • 2-Minute Intake</p>
-          <h2>Book your free 15-minute workflow audit</h2>
-          <p class="lead">
-            Tell us where your team loses the most time. We will map out a clean automation plan before you commit to anything.
+    <!-- Audit Intake Section -->
+    <section id="audit" class="section-spacious section-contrast">
+      <div class="container audit-split">
+        <div class="audit-copy reveal">
+          <span class="eyebrow-pill eyebrow-dark">2-Minute Intake</span>
+          <h2>Book a focused 15-minute <em>workflow</em> audit.</h2>
+          <p class="lead lead-dark">
+            Share where your team loses the most hours. We will send back a concrete 3-step automation blueprint within 48 hours—no hard pitch.
           </p>
-          <div class="guarantee-box">
-            <strong>What happens next:</strong>
-            <p>You receive a written 3-step roadmap within 48 hours—no hard sales pitch, and full UTM campaign attribution is preserved on submission.</p>
+          <div class="editorial-note">
+            <span class="mono-label">VERIFIED HANDOFF</span>
+            <p>All UTM parameters from your session are automatically attached to this form payload for end-to-end attribution testing.</p>
           </div>
         </div>
 
-        <form id="auditForm" class="intake-form" novalidate>
-          <div class="field">
-            <label for="fullName">Full Name</label>
-            <input id="fullName" name="full_name" type="text" placeholder="Dr. Elena Ramirez" required />
-          </div>
-          <div class="field">
-            <label for="workEmail">Work Email</label>
-            <input id="workEmail" name="email" type="email" placeholder="elena@clinicgroup.com" required />
-          </div>
-          <div class="field">
-            <label for="teamSize">Locations / Sites</label>
-            <select id="teamSize" name="locations">
-              <option value="1">1 Clinic</option>
-              <option value="2-5" selected>2–5 Clinics</option>
-              <option value="6+">6+ Clinics</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="bottleneck">Biggest Bottleneck</label>
-            <input id="bottleneck" name="bottleneck" type="text" placeholder="e.g. Expired stock &amp; manual Excel reports" />
-          </div>
+        <div class="bezel-outer bezel-dark reveal">
+          <form id="auditForm" class="bezel-inner form-core" novalidate>
+            <div class="field">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" name="full_name" type="text" placeholder="Dr. Elena Ramirez" required />
+            </div>
+            <div class="field">
+              <label for="workEmail">Work Email</label>
+              <input id="workEmail" name="email" type="email" placeholder="elena@clinicgroup.com" required />
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="teamSize">Clinic Locations</label>
+                <select id="teamSize" name="locations">
+                  <option value="1">1 Clinic</option>
+                  <option value="2-5" selected>2–5 Clinics</option>
+                  <option value="6+">6+ Clinics</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="bottleneck">Primary Bottleneck</label>
+                <input id="bottleneck" name="bottleneck" type="text" placeholder="Expired stock / Excel" />
+              </div>
+            </div>
 
-          <!-- Hidden UTM attribution fields populated automatically -->
-          <input type="hidden" name="utm_source" id="utm_source" />
-          <input type="hidden" name="utm_medium" id="utm_medium" />
-          <input type="hidden" name="utm_campaign" id="utm_campaign" />
-          <input type="hidden" name="utm_content" id="utm_content" />
-          <input type="hidden" name="utm_term" id="utm_term" />
+            <input type="hidden" name="utm_source" id="utm_source" />
+            <input type="hidden" name="utm_medium" id="utm_medium" />
+            <input type="hidden" name="utm_campaign" id="utm_campaign" />
+            <input type="hidden" name="utm_content" id="utm_content" />
+            <input type="hidden" name="utm_term" id="utm_term" />
 
-          <button type="submit" class="btn btn-primary btn-full">Get My Free Audit Roadmap</button>
-          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
-        </form>
+            <button type="submit" class="btn-pill btn-pill-lg btn-full">
+              <span>Request Free Audit Roadmap</span>
+              <span class="btn-circle" aria-hidden="true">↗</span>
+            </button>
+            <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- Subtle UTM Verification Drawer for Client Testing -->
   <div class="utm-inspector" id="utmInspector">
     <button type="button" class="utm-toggle" id="utmToggle">UTM Attribution: Ready</button>
     <div class="utm-panel" id="utmPanel" hidden>
       <div class="utm-panel-head">
-        <strong>Captured UTM Parameters</strong>
+        <span>Captured Session UTMs</span>
         <button type="button" id="simulateUtmBtn" class="mini-btn">Simulate Ad Click</button>
       </div>
       <pre id="utmDebugOutput"></pre>
@@ -190,8 +245,8 @@
 
   <footer class="site-footer">
     <div class="container footer-row">
-      <span>MedFlow Ops • Mobile-First Conversion Landing Page Demo</span>
-      <span>Built by Marco G.</span>
+      <span>MedFlow Ops — Conversion &amp; Attribution Architecture</span>
+      <span>Crafted by Marco G.</span>
     </div>
   </footer>
 
