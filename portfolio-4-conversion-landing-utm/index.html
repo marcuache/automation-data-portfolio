@@ -3,250 +3,355 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MedFlow Ops — Clinical Supply &amp; Workflow Architecture</title>
-  <meta name="description" content="Eliminate manual spreadsheets, stockouts, and expired inventory across multi-site clinics with automated alerts and real-time attribution." />
+  <title>MedFlow — Clinical Supply &amp; Workflow Automation</title>
+  <meta name="description" content="Automate clinic inventory tracking, 30-day expiry alerts, and lead attribution across multi-site medical groups without replacing your EHR." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="grain-overlay" aria-hidden="true"></div>
-
-  <header class="island-nav-wrap">
-    <nav class="island-nav" aria-label="Primary">
-      <a href="#top" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="logo">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <rect width="20" height="20" rx="5" fill="#111827" />
+          <path d="M5.5 10.5L8.5 13.5L14.5 6.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
         <span>MedFlow</span>
       </a>
-      <div class="nav-items">
-        <a href="#architecture">Architecture</a>
-        <a href="#outcomes">Outcomes</a>
-        <a href="#audit" class="btn-pill btn-pill-sm utm-link">
-          <span>Book Audit</span>
-          <span class="btn-circle" aria-hidden="true">↗</span>
-        </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#product">Product</a>
+        <a href="#workflows">Workflows</a>
+        <a href="#case-study">Customers</a>
+        <a href="#book-demo">Pricing &amp; Audit</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a href="#product" class="nav-secondary">Live preview</a>
+        <a href="#book-demo" class="btn btn-primary btn-sm">Book a walkthrough</a>
       </div>
-    </nav>
+    </div>
   </header>
 
   <main id="top">
-    <!-- Editorial Split Hero -->
+    <!-- Hero -->
     <section class="hero">
-      <div class="container hero-split">
-        <div class="hero-copy reveal">
-          <span class="eyebrow-pill">Outpatient &amp; Multi-Site Clinics</span>
-          <h1>
-            Stop losing clinical supplies to <em>silent</em> expiry and manual sheets.
-          </h1>
-          <p class="lead">
-            MedFlow connects your existing intake logs, supplier reorders, and attribution pipelines into one quiet, automated operating layer—without replacing your EHR.
-          </p>
-          <div class="hero-actions">
-            <a href="#audit" class="btn-pill btn-pill-lg utm-link">
-              <span>Request Workflow Audit</span>
-              <span class="btn-circle" aria-hidden="true">↗</span>
-            </a>
-            <a href="#architecture" class="link-editorial">Explore the pipeline</a>
-          </div>
-          <div class="hero-footnotes">
-            <span>01 / Live in 7 business days</span>
-            <span>02 / Automated 30-day expiry alerts</span>
-            <span>03 / End-to-end UTM attribution</span>
-          </div>
-        </div>
-
-        <!-- Double-Bezel Hardware-Style Operational Card -->
-        <aside class="bezel-outer hero-visual reveal" aria-label="Live Operational Snapshot">
-          <div class="bezel-inner snapshot-core">
-            <div class="snapshot-top">
-              <div>
-                <span class="mono-label">LIVE TELEMETRY • UNIT 04</span>
-                <h2 class="snapshot-title">Weekly Risk Digest</h2>
-              </div>
-              <span class="live-dot-badge"><i aria-hidden="true"></i>Synced</span>
-            </div>
-
-            <div class="snapshot-kpis">
-              <div class="kpi-tile">
-                <span class="kpi-caption">Expired / &le;30d</span>
-                <strong class="kpi-num is-danger">05 SKUs</strong>
-              </div>
-              <div class="kpi-tile">
-                <span class="kpi-caption">Value Protected</span>
-                <strong class="kpi-num">$2,457</strong>
-              </div>
-              <div class="kpi-tile">
-                <span class="kpi-caption">Hours Reclaimed</span>
-                <strong class="kpi-num is-emerald">6.5 hrs/wk</strong>
-              </div>
-            </div>
-
-            <div class="ledger-list">
-              <div class="ledger-row">
-                <div class="ledger-left">
-                  <span class="mono-sku">BIO-105</span>
-                  <span class="ledger-name">Ventilator Bacterial Filter</span>
-                </div>
-                <span class="ledger-status status-amber">14d left</span>
-              </div>
-              <div class="ledger-row">
-                <div class="ledger-left">
-                  <span class="mono-sku">BIO-110</span>
-                  <span class="ledger-name">Nebulizer Mask Kit</span>
-                </div>
-                <span class="ledger-status status-red">Expired</span>
-              </div>
-              <div class="ledger-row">
-                <div class="ledger-left">
-                  <span class="mono-sku">BIO-103</span>
-                  <span class="ledger-name">SpO2 Reusable Sensor</span>
-                </div>
-                <span class="ledger-status status-sage">Reorder queued</span>
-              </div>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Editorial Outcomes Strip -->
-    <section id="outcomes" class="outcomes-section">
-      <div class="container outcomes-grid reveal">
-        <div class="outcome-item">
-          <span class="outcome-num">42%</span>
-          <p>Average reduction in expired consumables within the first 60 days.</p>
-        </div>
-        <div class="outcome-item">
-          <span class="outcome-num">&lt; 2m</span>
-          <p>Daily Slack &amp; email briefing delivered to clinic operations leads.</p>
-        </div>
-        <div class="outcome-item">
-          <span class="outcome-num">100%</span>
-          <p>Campaign UTM attribution preserved from paid ad click to audit booking.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Asymmetrical Bento Architecture -->
-    <section id="architecture" class="section-spacious">
       <div class="container">
-        <div class="section-intro reveal">
-          <span class="eyebrow-pill">System Architecture</span>
-          <h2>Designed around the spreadsheets your staff <em>already</em> trusts.</h2>
+        <div class="hero-header">
+          <div class="hero-announcement">
+            <span class="badge-new">v2.4</span>
+            <span>Now with automated HubSpot &amp; Slack reorder routing</span>
+          </div>
+          <h1>Clinical supply automation without replacing your EHR.</h1>
+          <p class="hero-sub">
+            Connect your clinic spreadsheets, intake forms, and vendor orders into one automated ledger. Catch expiring lots 30 days out and preserve full campaign attribution on every inquiry.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#book-demo" class="btn btn-primary">Book a 15-min walkthrough</a>
+            <a href="#product" class="btn btn-outline">Inspect live workspace</a>
+          </div>
+          <p class="hero-note">Works with Google Sheets, Airtable, CSV exports, and n8n webhooks.</p>
         </div>
 
-        <div class="bento-grid">
-          <article class="bezel-outer bento-featured reveal">
-            <div class="bezel-inner bento-core">
-              <div class="bento-meta">
-                <span class="mono-label">STAGE 01 • INGESTION &amp; NORMALIZATION</span>
-              </div>
-              <h3>Messy CSVs and intake logs turned into a single source of truth.</h3>
-              <p>
-                Whether your clinics export from legacy hospital ERPs, Google Sheets, or Airtable, our Python &amp; n8n layer standardizes mixed date formats, deduplicates SKUs, and flags anomalies before anyone opens a report.
-              </p>
-              <div class="bento-tags">
-                <span>Python ETL</span>
-                <span>SKU Deduplication</span>
-                <span>Zero Manual Copy-Paste</span>
-              </div>
+        <!-- Interactive Product Console (Linear/Ramp inspired) -->
+        <div id="product" class="product-shell" aria-label="Interactive MedFlow Workspace">
+          <div class="shell-toolbar">
+            <div class="shell-tabs" role="tablist" aria-label="Workspace views">
+              <button type="button" class="shell-tab is-active" data-tab="inventory" role="tab" aria-selected="true">
+                Expiring Stock <span class="tab-count">5</span>
+              </button>
+              <button type="button" class="shell-tab" data-tab="reorders" role="tab" aria-selected="false">
+                Reorder Queue <span class="tab-count">3</span>
+              </button>
+              <button type="button" class="shell-tab" data-tab="attribution" role="tab" aria-selected="false">
+                Webhook &amp; UTM Log
+              </button>
             </div>
-          </article>
+            <div class="shell-meta">
+              <span class="mono-pill">Last sync: 4m ago • 12 active SKUs</span>
+            </div>
+          </div>
 
-          <div class="bento-stack">
-            <article class="bezel-outer reveal">
-              <div class="bezel-inner bento-core">
-                <span class="mono-label">STAGE 02 • PROACTIVE ROUTING</span>
-                <h3>30-day expiry &amp; reorder triggers.</h3>
-                <p>Threshold rules route urgent items straight to procurement on Slack or email with exact lot value at risk.</p>
-              </div>
-            </article>
+          <!-- Tab 1: Inventory -->
+          <div class="shell-panel is-active" data-panel="inventory">
+            <table class="app-table">
+              <thead>
+                <tr>
+                  <th>SKU</th>
+                  <th>Item</th>
+                  <th>Location</th>
+                  <th>On hand / Min</th>
+                  <th>Expiry</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">BIO-110</td>
+                  <td>Nebulizer Mask Kit</td>
+                  <td>ER-Supply-B</td>
+                  <td>22 / 20</td>
+                  <td>2026-12-18</td>
+                  <td><span class="status status-red">Expired</span></td>
+                </tr>
+                <tr>
+                  <td class="mono">BIO-104</td>
+                  <td>Nitrile Exam Gloves (Box 100)</td>
+                  <td>Central-Warehouse</td>
+                  <td>180 / 50</td>
+                  <td>2026-12-20</td>
+                  <td><span class="status status-red">Expired</span></td>
+                </tr>
+                <tr>
+                  <td class="mono">BIO-105</td>
+                  <td>Ventilator Bacterial Filter</td>
+                  <td>ICU-Storage-A</td>
+                  <td>8 / 15</td>
+                  <td>2027-01-05</td>
+                  <td><span class="status status-amber">Expiring (14d)</span></td>
+                </tr>
+                <tr>
+                  <td class="mono">BIO-101</td>
+                  <td>ECG Electrodes (Pack 50)</td>
+                  <td>ICU-Storage-A</td>
+                  <td>12 / 25</td>
+                  <td>2027-01-10</td>
+                  <td><span class="status status-amber">Expiring (19d)</span></td>
+                </tr>
+                <tr>
+                  <td class="mono">BIO-108</td>
+                  <td>Syringe 10ml Luer Lock (Box)</td>
+                  <td>Central-Warehouse</td>
+                  <td>14 / 30</td>
+                  <td>2027-01-15</td>
+                  <td><span class="status status-amber">Expiring (24d)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-            <article class="bezel-outer reveal">
-              <div class="bezel-inner bento-core">
-                <span class="mono-label">STAGE 03 • ATTRIBUTION</span>
-                <h3>Zero-loss UTM campaign tracking.</h3>
-                <p>Every paid-traffic audit request retains its original source, medium, and campaign all the way into your CRM.</p>
+          <!-- Tab 2: Reorder Queue -->
+          <div class="shell-panel" data-panel="reorders" hidden>
+            <table class="app-table">
+              <thead>
+                <tr>
+                  <th>SKU</th>
+                  <th>Item</th>
+                  <th>Current Stock</th>
+                  <th>Reorder Point</th>
+                  <th>Unit Cost</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">BIO-103</td>
+                  <td>SpO2 Sensor Adult Reusable</td>
+                  <td>4</td>
+                  <td>8</td>
+                  <td>$85.00</td>
+                  <td><span class="status status-blue">PO Drafted</span></td>
+                </tr>
+                <tr>
+                  <td class="mono">BIO-106</td>
+                  <td>Defibrillator Pads Adult</td>
+                  <td>6</td>
+                  <td>10</td>
+                  <td>$42.00</td>
+                  <td><span class="status status-blue">PO Drafted</span></td>
+                </tr>
+                <tr>
+                  <td class="mono">BIO-112</td>
+                  <td>Blood Pressure Cuff Adult</td>
+                  <td>9</td>
+                  <td>10</td>
+                  <td>$34.00</td>
+                  <td><span class="status status-gray">Queued</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Tab 3: Attribution Log -->
+          <div class="shell-panel" data-panel="attribution" hidden>
+            <div class="log-view">
+              <div class="log-header">
+                <span class="mono">POST /webhook/audit-intake • HTTP 200</span>
+                <button type="button" id="simulateUtmBtn" class="btn-inline">Simulate ad click (?utm_source=meta)</button>
               </div>
-            </article>
+              <pre id="utmDebugOutput" class="code-box"></pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- Customer Strip -->
+        <div class="logos-strip">
+          <span class="logos-label">Built for outpatient clinics, diagnostics labs, and regional care networks</span>
+          <div class="logos-row">
+            <span>NORTE MED</span>
+            <span>CLÍNICA DEL VALLE</span>
+            <span>SAN LUCAS OPS</span>
+            <span>BIOHEALTH LABS</span>
+            <span>CENTRO MÉDICO SUR</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Audit Intake Section -->
-    <section id="audit" class="section-spacious section-contrast">
-      <div class="container audit-split">
-        <div class="audit-copy reveal">
-          <span class="eyebrow-pill eyebrow-dark">2-Minute Intake</span>
-          <h2>Book a focused 15-minute <em>workflow</em> audit.</h2>
-          <p class="lead lead-dark">
-            Share where your team loses the most hours. We will send back a concrete 3-step automation blueprint within 48 hours—no hard pitch.
+    <!-- Feature Row 1 -->
+    <section id="workflows" class="feature-section">
+      <div class="container feature-row">
+        <div class="feature-copy">
+          <span class="section-tag">Data Normalization</span>
+          <h2>Turn messy clinic exports into clean, deduplicated stock ledgers.</h2>
+          <p>
+            Most multi-site clinics track supplies across mismatched spreadsheets with mixed date formats and duplicate SKU rows. MedFlow runs a scheduled Python ETL pass that normalizes dates, calculates lot value at risk, and outputs audit-ready tables.
           </p>
-          <div class="editorial-note">
-            <span class="mono-label">VERIFIED HANDOFF</span>
-            <p>All UTM parameters from your session are automatically attached to this form payload for end-to-end attribution testing.</p>
+          <ul class="check-list">
+            <li>Standardizes <code>YYYY-MM-DD</code>, <code>DD/MM/YYYY</code>, and <code>MM-DD-YYYY</code> formats</li>
+            <li>Removes duplicate SKU entries before alerts fire</li>
+            <li>Exports clean CSVs directly for Power BI or Excel</li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="code-card">
+            <div class="code-card-head">
+              <span class="mono">alerts_payload.json</span>
+              <span class="mono muted">Automated daily run</span>
+            </div>
+            <pre>{
+  "reference_date": "2026-12-23",
+  "summary": {
+    "total_skus": 12,
+    "expired_count": 2,
+    "expiring_soon_count": 3,
+    "low_stock_count": 3,
+    "at_risk_inventory_usd": 2457.10
+  }
+}</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Row 2 -->
+    <section class="feature-section feature-alt">
+      <div class="container feature-row feature-reverse">
+        <div class="feature-copy">
+          <span class="section-tag">Alert Routing &amp; Attribution</span>
+          <h2>Send urgent stock alerts to Slack and keep ad UTMs intact.</h2>
+          <p>
+            High-priority shortages route immediately to your purchasing channel via n8n webhooks with automatic retry handling. On the acquisition side, every inbound clinic inquiry retains its original UTM parameters from ad click through CRM handoff.
+          </p>
+          <ul class="check-list">
+            <li>3x automatic retry policy on HubSpot &amp; Slack API calls</li>
+            <li>Rejects malformed form payloads before polluting your CRM</li>
+            <li>Persists <code>utm_source</code>, <code>utm_medium</code>, and <code>utm_campaign</code> in session</li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="slack-card">
+            <div class="slack-head">
+              <strong>#clinic-supply-alerts</strong>
+              <span>08:00 AM</span>
+            </div>
+            <div class="slack-body">
+              <p class="slack-title">Daily Inventory Risk Digest — 5 items require review</p>
+              <p class="slack-line"><code>BIO-110</code> Nebulizer Mask Kit — <strong>EXPIRED</strong> (ER-Supply-B)</p>
+              <p class="slack-line"><code>BIO-105</code> Ventilator Bacterial Filter — <strong>14 days left</strong> (Qty 8/15)</p>
+              <p class="slack-line"><code>BIO-103</code> SpO2 Sensor — <strong>Low stock</strong> (Qty 4/8 • $85/unit)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study Quote -->
+    <section id="case-study" class="quote-section">
+      <div class="container quote-wrap">
+        <blockquote>
+          “We used to spend Friday afternoons reconciling three separate supply sheets across our outpatient rooms. Now the expiry alerts hit Slack every Monday morning and our purchasing lead only reviews exceptions.”
+        </blockquote>
+        <div class="quote-author">
+          <span class="avatar-badge">MG</span>
+          <div>
+            <strong>Operations &amp; Biomedical Engineering</strong>
+            <span>Hospital &amp; Outpatient Clinic Workflow Implementation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking / Intake Section -->
+    <section id="book-demo" class="demo-section">
+      <div class="container demo-grid">
+        <div class="demo-info">
+          <span class="section-tag">15-Minute Walkthrough</span>
+          <h2>See how this fits your current stack.</h2>
+          <p>
+            Bring one sample spreadsheet or describe your current intake flow. We will map out the exact automation and reporting setup in one call.
+          </p>
+          <div class="agenda-list">
+            <div class="agenda-item">
+              <strong>1. Review your current bottleneck</strong>
+              <span>Spreadsheets, CRM sync gaps, or manual reporting</span>
+            </div>
+            <div class="agenda-item">
+              <strong>2. Confirm data &amp; webhook flow</strong>
+              <span>Google Sheets, Airtable, n8n, or Power BI outputs</span>
+            </div>
+            <div class="agenda-item">
+              <strong>3. Fixed-scope 7-day rollout plan</strong>
+              <span>Clear milestones before any work begins</span>
+            </div>
           </div>
         </div>
 
-        <div class="bezel-outer bezel-dark reveal">
-          <form id="auditForm" class="bezel-inner form-core" novalidate>
+        <form id="auditForm" class="demo-form" novalidate>
+          <h3>Request a workflow walkthrough</h3>
+          <div class="field">
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="full_name" type="text" placeholder="Elena Ramirez" required />
+          </div>
+          <div class="field">
+            <label for="workEmail">Work email</label>
+            <input id="workEmail" name="email" type="email" placeholder="elena@clinicgroup.com" required />
+          </div>
+          <div class="field-row">
             <div class="field">
-              <label for="fullName">Full Name</label>
-              <input id="fullName" name="full_name" type="text" placeholder="Dr. Elena Ramirez" required />
+              <label for="teamSize">Locations</label>
+              <select id="teamSize" name="locations">
+                <option value="1">1 clinic</option>
+                <option value="2-5" selected>2–5 clinics</option>
+                <option value="6+">6+ clinics</option>
+              </select>
             </div>
             <div class="field">
-              <label for="workEmail">Work Email</label>
-              <input id="workEmail" name="email" type="email" placeholder="elena@clinicgroup.com" required />
+              <label for="bottleneck">Current tool</label>
+              <input id="bottleneck" name="bottleneck" type="text" placeholder="Excel / Airtable / HubSpot" />
             </div>
-            <div class="field-row">
-              <div class="field">
-                <label for="teamSize">Clinic Locations</label>
-                <select id="teamSize" name="locations">
-                  <option value="1">1 Clinic</option>
-                  <option value="2-5" selected>2–5 Clinics</option>
-                  <option value="6+">6+ Clinics</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="bottleneck">Primary Bottleneck</label>
-                <input id="bottleneck" name="bottleneck" type="text" placeholder="Expired stock / Excel" />
-              </div>
-            </div>
+          </div>
 
-            <input type="hidden" name="utm_source" id="utm_source" />
-            <input type="hidden" name="utm_medium" id="utm_medium" />
-            <input type="hidden" name="utm_campaign" id="utm_campaign" />
-            <input type="hidden" name="utm_content" id="utm_content" />
-            <input type="hidden" name="utm_term" id="utm_term" />
+          <input type="hidden" name="utm_source" id="utm_source" />
+          <input type="hidden" name="utm_medium" id="utm_medium" />
+          <input type="hidden" name="utm_campaign" id="utm_campaign" />
+          <input type="hidden" name="utm_content" id="utm_content" />
+          <input type="hidden" name="utm_term" id="utm_term" />
 
-            <button type="submit" class="btn-pill btn-pill-lg btn-full">
-              <span>Request Free Audit Roadmap</span>
-              <span class="btn-circle" aria-hidden="true">↗</span>
-            </button>
-            <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
-          </form>
-        </div>
+          <button type="submit" class="btn btn-primary btn-full">Book walkthrough</button>
+          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+          <p class="form-fineprint">UTM parameters are captured automatically on submit. <a href="#product" id="openUtmTabLink">Inspect captured payload</a>.</p>
+        </form>
       </div>
     </section>
   </main>
 
-  <div class="utm-inspector" id="utmInspector">
-    <button type="button" class="utm-toggle" id="utmToggle">UTM Attribution: Ready</button>
-    <div class="utm-panel" id="utmPanel" hidden>
-      <div class="utm-panel-head">
-        <span>Captured Session UTMs</span>
-        <button type="button" id="simulateUtmBtn" class="mini-btn">Simulate Ad Click</button>
-      </div>
-      <pre id="utmDebugOutput"></pre>
-    </div>
-  </div>
-
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <span>MedFlow Ops — Conversion &amp; Attribution Architecture</span>
-      <span>Crafted by Marco G.</span>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>MedFlow Ops • Built by Marco G.</span>
+      <span id="utmFooterStatus" class="mono">UTM session: ready</span>
     </div>
   </footer>
 

@@ -1,34 +1,34 @@
 /**
- * End-to-End UTM Attribution, Form Handling & IntersectionObserver Reveals
+ * Interactive Workspace Tabs & End-to-End UTM Attribution Handler
  */
 
 (function () {
   const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
   const STORAGE_KEY = "medflow_utm_params";
 
-  // Enable progressive scroll reveal only when JS is active
-  document.documentElement.classList.add("js-ready");
+  function switchTab(tabName) {
+    document.querySelectorAll(".shell-tab").forEach((btn) => {
+      const active = btn.getAttribute("data-tab") === tabName;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-selected", active ? "true" : "false");
+    });
 
-  function initScrollReveals() {
-    const targets = document.querySelectorAll(".reveal");
-    if (!("IntersectionObserver" in window)) {
-      targets.forEach((el) => el.classList.add("is-visible"));
-      return;
-    }
+    document.querySelectorAll(".shell-panel").forEach((panel) => {
+      const active = panel.getAttribute("data-panel") === tabName;
+      panel.classList.toggle("is-active", active);
+      panel.hidden = !active;
+    });
+  }
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
+  document.querySelectorAll(".shell-tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      switchTab(btn.getAttribute("data-tab"));
+    });
+  });
 
-    targets.forEach((el) => observer.observe(el));
+  const openUtmLink = document.getElementById("openUtmTabLink");
+  if (openUtmLink) {
+    openUtmLink.addEventListener("click", () => switchTab("attribution"));
   }
 
   function readQueryUtms() {
@@ -73,20 +73,33 @@
     });
 
     const debugEl = document.getElementById("utmDebugOutput");
-    const toggleEl = document.getElementById("utmToggle");
+    const footerEl = document.getElementById("utmFooterStatus");
+    const payload = {
+      utm_parameters: Object.keys(active).length ? active : { status: "none_in_url_yet" },
+      persisted_in: "sessionStorage",
+    };
+
     if (debugEl) {
-      debugEl.textContent = JSON.stringify(
-        Object.keys(active).length ? active : { status: "No UTMs in URL yet" },
-        null,
-        2
-      );
+      debugEl.textContent = JSON.stringify(payload, null, 2);
     }
-    if (toggleEl) {
+    if (footerEl) {
       const count = Object.keys(active).length;
-      toggleEl.textContent = count > 0 ? `UTM Attribution: ${count} active` : "UTM Attribution: Ready";
+      footerEl.textContent = count > 0 ? `UTM session: ${count} active (${active.utm_source || "tracked"})` : "UTM session: ready";
     }
 
     return active;
+  }
+
+  const simBtn = document.getElementById("simulateUtmBtn");
+  if (simBtn) {
+    simBtn.addEventListener("click", () => {
+      const url = new URL(window.location.href);
+      url.searchParams.set("utm_source", "meta_ads");
+      url.searchParams.set("utm_medium", "cpc");
+      url.searchParams.set("utm_campaign", "clinic_walkthrough_q1");
+      window.history.replaceState({}, "", url.toString());
+      syncUtms();
+    });
   }
 
   const form = document.getElementById("auditForm");
@@ -106,33 +119,11 @@
       }
 
       const activeUtms = syncUtms();
-      const sourceLabel = activeUtms.utm_source ? ` (source: ${activeUtms.utm_source})` : "";
+      const sourceLabel = activeUtms.utm_source ? ` (UTM source: ${activeUtms.utm_source})` : "";
       feedback.className = "form-feedback";
-      feedback.textContent = `Audit request captured for ${name}${sourceLabel}. Ready for CRM handoff.`;
+      feedback.textContent = `Walkthrough requested for ${name}${sourceLabel}. Ready for CRM handoff.`;
     });
   }
 
-  const toggleBtn = document.getElementById("utmToggle");
-  const panel = document.getElementById("utmPanel");
-  const simBtn = document.getElementById("simulateUtmBtn");
-
-  if (toggleBtn && panel) {
-    toggleBtn.addEventListener("click", () => {
-      panel.hidden = !panel.hidden;
-    });
-  }
-
-  if (simBtn) {
-    simBtn.addEventListener("click", () => {
-      const url = new URL(window.location.href);
-      url.searchParams.set("utm_source", "meta_ads");
-      url.searchParams.set("utm_medium", "cpc");
-      url.searchParams.set("utm_campaign", "clinic_audit_q1");
-      window.history.replaceState({}, "", url.toString());
-      syncUtms();
-    });
-  }
-
-  initScrollReveals();
   syncUtms();
 })();
